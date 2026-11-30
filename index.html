@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thailand Waste Watch — แดชบอร์ดปัญหาขยะอุตสาหกรรม สารพิษ และขยะอิเล็กทรอนิกส์ (ย้อนหลัง 5 ปี)</title>
+  <meta name="description" content="แดชบอร์ดติดตามปัญหาขยะอุตสาหกรรม กากสารพิษ ขยะอิเล็กทรอนิกส์ แนวโน้มรายปี และแผนที่ตำแหน่งเกิดเหตุในประเทศไทยย้อนหลัง 5 ปี พร้อมแหล่งอ้างอิง">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  >
+  <link rel="stylesheet" href="./assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-top">
+          <span class="brand-badge">Thailand Waste Watch • ข้อมูลเปิดเพื่อสาธารณะ</span>
+        </div>
+        <h1>แดชบอร์ดปัญหาขยะอุตสาหกรรม สารพิษ และขยะอิเล็กทรอนิกส์</h1>
+        <p class="subtitle">
+          สำรวจเหตุการณ์ย้อนหลัง 5 ปี แยกตามจังหวัดและรายปี ดูแนวโน้มการเพิ่ม-ลด และตรวจสอบตำแหน่งจุดเกิดเหตุบนแผนที่พร้อมแหล่งอ้างอิง
+        </p>
+      </div>
+      <div class="data-status-card" id="data-status-card" aria-live="polite">
+        <div class="status-row">
+          <span class="status-dot" id="status-dot"></span>
+          <strong id="status-label">กำลังโหลดข้อมูล...</strong>
+        </div>
+        <div class="status-meta" id="status-updated">อัปเดตล่าสุด: —</div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="เมนูหลัก">
+    <div class="container nav-inner">
+      <a href="#dashboard-overview" class="nav-link active">ภาพรวม &amp; แนวโน้ม 5 ปี</a>
+      <a href="#incident-map-section" class="nav-link">แผนที่จุดเกิดเหตุ</a>
+      <a href="#province-year" class="nav-link">ตารางรายจังหวัด &amp; รายปี</a>
+      <a href="#cases" class="nav-link">รายการเคสและคดีความ</a>
+      <a href="#sources" class="nav-link">แหล่งข้อมูลอ้างอิง</a>
+    </div>
+  </nav>
+
+  <main class="container main-content">
+    <!-- Global Interactive Filter Bar -->
+    <section class="global-filter-panel" aria-label="ค้นหาและกรองข้อมูลแดชบอร์ด">
+      <div class="filter-head">
+        <div>
+          <h2 class="filter-title">ค้นหาและกรองข้อมูล</h2>
+          <p class="filter-subtitle" id="active-scope-text">กำลังแสดง: ภาพรวมทั้งประเทศ • ทุกปี • ทุกประเภทปัญหา</p>
+        </div>
+        <button type="button" id="btn-reset-filters" class="btn btn-secondary">ล้างตัวกรองทั้งหมด</button>
+      </div>
+      <div class="filter-grid">
+        <div class="filter-group">
+          <label for="filter-province">จังหวัด</label>
+          <select id="filter-province">
+            <option value="">ทุกจังหวัด (ทั้งประเทศ)</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="filter-year">ปี พ.ศ.</label>
+          <select id="filter-year">
+            <option value="">ทุกปี</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="filter-category">ประเภทปัญหา</label>
+          <select id="filter-category">
+            <option value="">ทุกประเภท</option>
+          </select>
+        </div>
+        <div class="filter-group filter-search">
+          <label for="filter-search">ค้นหาคำสำคัญ</label>
+          <input type="search" id="filter-search" placeholder="ชื่อเคส, ตำบล/อำเภอ, โรงงาน, สารพิษ, สถานะคดี...">
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: KPI Cards & 5-Year Trend -->
+    <section id="dashboard-overview" class="section-block">
+      <div class="kpi-grid" aria-label="ตัวชี้วัดหลัก">
+        <article class="kpi-card">
+          <span class="kpi-label">จำนวนเคสที่พบ</span>
+          <strong class="kpi-value" id="kpi-total-cases">0</strong>
+          <span class="kpi-note" id="kpi-cases-scope">ภาพรวมทั้งประเทศ</span>
+        </article>
+
+        <article class="kpi-card kpi-card-trend" id="kpi-trend-card">
+          <span class="kpi-label">แนวโน้มปีล่าสุด (เทียบปีก่อนหน้า)</span>
+          <strong class="kpi-value kpi-trend-value" id="kpi-yoy-value">—</strong>
+          <span class="kpi-note" id="kpi-yoy-note">รอข้อมูลเปรียบเทียบรายปี</span>
+        </article>
+
+        <article class="kpi-card">
+          <span class="kpi-label">จังหวัดที่พบเหตุ</span>
+          <strong class="kpi-value" id="kpi-total-provinces">0</strong>
+          <span class="kpi-note" id="kpi-mapped-note">มีพิกัดบนแผนที่ 0 เคส</span>
+        </article>
+
+        <article class="kpi-card">
+          <span class="kpi-label">แหล่งข้อมูลอ้างอิง</span>
+          <strong class="kpi-value" id="kpi-total-sources">0</strong>
+          <span class="kpi-note" id="kpi-year-range">ช่วงปี: —</span>
+        </article>
+      </div>
+
+      <div class="overview-grid">
+        <div class="panel">
+          <div class="panel-head">
+            <div>
+              <h3 id="trend-chart-title">แนวโน้มจำนวนเคสรายปี (ย้อนหลัง 5 ปี)</h3>
+              <p class="panel-hint" id="trend-chart-subtitle">เส้นแนวโน้มรวมและจำนวนเคสแยกตามประเภทปัญหา (คลิกแท่งปีเพื่อกรอง)</p>
+            </div>
+            <div class="legend-inline">
+              <span class="legend-chip"><i class="dot dot-industrial"></i>ขยะอุตสาหกรรม</span>
+              <span class="legend-chip"><i class="dot dot-toxic"></i>สารพิษ</span>
+              <span class="legend-chip"><i class="dot dot-ewaste"></i>ขยะอิเล็กทรอนิกส์</span>
+            </div>
+          </div>
+          <div id="trend-chart-wrap" class="chart-box">
+            <canvas id="trend-chart-canvas" aria-label="กราฟแนวโน้มจำนวนเคสรายปี"></canvas>
+            <div id="trend-chart-empty" class="empty-state"></div>
+          </div>
+          <div id="trend-summary-callout" class="trend-callout" hidden></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <div>
+              <h3>สัดส่วนตามประเภทปัญหา</h3>
+              <p class="panel-hint">ปรับตามจังหวัดและปีที่เลือก</p>
+            </div>
+          </div>
+          <div id="category-breakdown" class="category-bars"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Interactive Incident Map -->
+    <section id="incident-map-section" class="section-block">
+      <div class="section-head">
+        <h2>แผนที่แสดงตำแหน่งจุดเกิดเหตุภายในจังหวัด</h2>
+        <p class="section-desc">
+          ปักหมุดตำแหน่งที่เกิดเหตุ (ตำบล/อำเภอ/สถานที่) เลือกจังหวัดด้านบนเพื่อซูมเข้าพื้นที่ และคลิกที่หมุดเพื่อดูรายละเอียดเคสพร้อมแหล่งอ้างอิง
+        </p>
+      </div>
+
+      <div class="panel map-panel">
+        <div class="map-toolbar">
+          <div class="map-stats" id="map-stats-text">กำลังเตรียมแผนที่...</div>
+          <div class="map-legend">
+            <span class="legend-chip"><i class="dot dot-industrial"></i>ขยะอุตสาหกรรม</span>
+            <span class="legend-chip"><i class="dot dot-toxic"></i>สารพิษ</span>
+            <span class="legend-chip"><i class="dot dot-ewaste"></i>ขยะอิเล็กทรอนิกส์</span>
+            <span class="precision-note">* วงล้อมรอบหมุดแสดงระดับความแม่นยำของพิกัด (จุดเกิดเหตุ / ตำบล / อำเภอ / จังหวัด)</span>
+          </div>
+        </div>
+        <div class="map-frame">
+          <div id="incident-map" class="incident-map" aria-label="แผนที่ตำแหน่งเกิดเหตุในประเทศไทย"></div>
+          <div id="map-overlay-notice" class="map-overlay-notice" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Province & Year Matrix with Trend -->
+    <section id="province-year" class="section-block">
+      <div class="section-head">
+        <h2>ตารางสรุปรายจังหวัดและรายปี พร้อมแนวโน้มเพิ่ม-ลด</h2>
+        <p class="section-desc">คลิกที่ชื่อจังหวัดหรือตัวเลขในปีใดก็ได้เพื่อกรองแดชบอร์ดและซูมแผนที่ไปยังจังหวัดนั้นทันที</p>
+      </div>
+
+      <div class="panel">
+        <div id="province-matrix-container" class="matrix-wrapper"></div>
+      </div>
+    </section>
+
+    <!-- Section 4: Detailed Cases List -->
+    <section id="cases" class="section-block">
+      <div class="section-head">
+        <h2>รายละเอียดแต่ละเคส พื้นที่ ผลกระทบ และสถานะคดี</h2>
+        <p class="section-desc">แสดงรายการเคสที่ตรงกับตัวกรองด้านบน พร้อมตำแหน่งพื้นที่ ความแม่นยำพิกัด และลิงก์แหล่งข้อมูลอ้างอิง</p>
+      </div>
+
+      <div class="results-bar">
+        <span id="results-count">แสดง 0 รายการ</span>
+        <div class="sort-wrap">
+          <label for="sort-cases">เรียงลำดับ:</label>
+          <select id="sort-cases">
+            <option value="year_desc">ปีล่าสุดก่อน</option>
+            <option value="year_asc">ปีเก่าสุดก่อน</option>
+            <option value="province_asc">ชื่อจังหวัด (ก–ฮ)</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="cases-list" class="cases-grid"></div>
+    </section>
+
+    <!-- Section 5: Sources Directory -->
+    <section id="sources" class="section-block">
+      <div class="section-head">
+        <h2>แหล่งข้อมูลอ้างอิงทั้งหมด</h2>
+        <p class="section-desc">รายการรายงานหน่วยงานราชการ องค์กรด้านสิ่งแวดล้อม และสำนักข่าวที่ใช้ประกอบข้อมูลในแดชบอร์ด</p>
+      </div>
+
+      <div class="panel">
+        <div class="sources-toolbar">
+          <input type="search" id="filter-sources" placeholder="ค้นหาชื่อแหล่งข้อมูล หน่วยงาน หรือประเภท...">
+          <span id="sources-count" class="muted-text">0 แหล่งข้อมูล</span>
+        </div>
+        <div id="sources-list" class="sources-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        <strong>หลักความโปร่งใสของข้อมูล:</strong> แดชบอร์ดนี้แสดงเฉพาะข้อมูลจริงที่มีแหล่งอ้างอิงตรวจสอบได้เท่านั้น
+        ไม่มีการแต่งหรือเติมข้อมูลจำลอง และระบุระดับความแม่นยำของพิกัดแผนที่ในทุกเคส
+      </p>
+      <p class="footer-meta">
+        แหล่งข้อมูล JSON (Schema v1.1): <code>data/cases_by_province_year.json</code> และ <code>data/sources.json</code> • แผนที่โดย OpenStreetMap &amp; Leaflet
+      </p>
+    </div>
+  </footer>
+
+  <!-- Case Detail Modal -->
+  <div id="case-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <div id="modal-badges" class="badge-row"></div>
+          <h3 id="modal-title">รายละเอียดเคส</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="ปิดหน้าต่าง">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-close-modal>ปิด</button>
+      </div>
+    </div>
+  </div>
+
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+    defer
+  ></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+  <script src="./assets/app.js" defer></script>
+</body>
+</html>
