@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1",
-  "updated_at": "2026-11-30T19:07:20+07:00",
-  "total_cases": 39,
-  "provinces_count": 22,
+  "updated_at": "2026-11-30T19:49:00+07:00",
+  "total_cases": 84,
+  "provinces_count": 31,
   "years_be": [
     2565,
     2566,
@@ -24,34 +24,34 @@
   ],
   "yearly_summary": {
     "2565": {
-      "total": 4,
+      "total": 6,
       "by_category": {
         "ขยะอุตสาหกรรม": 1,
-        "สารพิษ": 1,
+        "สารพิษ": 3,
         "ขยะอิเล็กทรอนิกส์": 2
       }
     },
     "2566": {
-      "total": 3,
+      "total": 22,
       "by_category": {
-        "ขยะอุตสาหกรรม": 1,
-        "สารพิษ": 1,
+        "ขยะอุตสาหกรรม": 11,
+        "สารพิษ": 10,
         "ขยะอิเล็กทรอนิกส์": 1
       }
     },
     "2567": {
-      "total": 11,
+      "total": 25,
       "by_category": {
-        "ขยะอุตสาหกรรม": 0,
-        "สารพิษ": 8,
+        "ขยะอุตสาหกรรม": 7,
+        "สารพิษ": 15,
         "ขยะอิเล็กทรอนิกส์": 3
       }
     },
     "2568": {
-      "total": 5,
+      "total": 15,
       "by_category": {
-        "ขยะอุตสาหกรรม": 3,
-        "สารพิษ": 0,
+        "ขยะอุตสาหกรรม": 9,
+        "สารพิษ": 4,
         "ขยะอิเล็กทรอนิกส์": 2
       }
     },
@@ -66,18 +66,102 @@
   },
   "province_summary": {
     "ชลบุรี": {
-      "total_cases": 7,
+      "total_cases": 13,
       "counts_by_year": {
         "2565": 0,
-        "2566": 0,
-        "2567": 2,
+        "2566": 2,
+        "2567": 6,
         "2568": 0,
         "2569": 5
       },
       "latest_year_be": 2569,
       "previous_year_be": 2567,
-      "yoy_change": 3,
+      "yoy_change": -1,
+      "trend": "down"
+    },
+    "สมุทรสาคร": {
+      "total_cases": 9,
+      "counts_by_year": {
+        "2565": 0,
+        "2566": 0,
+        "2567": 4,
+        "2568": 4,
+        "2569": 1
+      },
+      "latest_year_be": 2569,
+      "previous_year_be": 2568,
+      "yoy_change": -3,
+      "trend": "down"
+    },
+    "นครปฐม": {
+      "total_cases": 7,
+      "counts_by_year": {
+        "2565": 1,
+        "2566": 3,
+        "2567": 1,
+        "2568": 2,
+        "2569": 0
+      },
+      "latest_year_be": 2568,
+      "previous_year_be": 2567,
+      "yoy_change": 1,
       "trend": "up"
+    },
+    "สมุทรปราการ": {
+      "total_cases": 5,
+      "counts_by_year": {
+        "2565": 1,
+        "2566": 2,
+        "2567": 1,
+        "2568": 0,
+        "2569": 1
+      },
+      "latest_year_be": 2569,
+      "previous_year_be": 2567,
+      "yoy_change": 0,
+      "trend": "flat"
+    },
+    "ราชบุรี": {
+      "total_cases": 4,
+      "counts_by_year": {
+        "2565": 1,
+        "2566": 3,
+        "2567": 0,
+        "2568": 0,
+        "2569": 0
+      },
+      "latest_year_be": 2566,
+      "previous_year_be": 2565,
+      "yoy_change": 2,
+      "trend": "up"
+    },
+    "สงขลา": {
+      "total_cases": 3,
+      "counts_by_year": {
+        "2565": 0,
+        "2566": 1,
+        "2567": 0,
+        "2568": 2,
+        "2569": 0
+      },
+      "latest_year_be": 2568,
+      "previous_year_be": 2566,
+      "yoy_change": 1,
+      "trend": "up"
+    },
+    "สระบุรี": {
+      "total_cases": 3,
+      "counts_by_year": {
+        "2565": 0,
+        "2566": 2,
+        "2567": 0,
+        "2568": 0,
+        "2569": 1
+      },
+      "latest_year_be": 2569,
+      "previous_year_be": 2566,
+      "yoy_change": -1,
+      "trend": "down"
     },
     "เพชรบูรณ์": {
       "total_cases": 3,
@@ -107,6 +191,34 @@
       "yoy_change": 0,
       "trend": "flat"
     },
+    "ฉะเชิงเทรา": {
+      "total_cases": 2,
+      "counts_by_year": {
+        "2565": 0,
+        "2566": 1,
+        "2567": 1,
+        "2568": 0,
+        "2569": 0
+      },
+      "latest_year_be": 2567,
+      "previous_year_be": 2566,
+      "yoy_change": 0,
+      "trend": "flat"
+    },
+    "ปราจีนบุรี": {
+      "total_cases": 2,
+      "counts_by_year": {
+        "2565": 1,
+        "2566": 0,
+        "2567": 1,
+        "2568": 0,
+        "2569": 0
+      },
+      "latest_year_be": 2567,
+      "previous_year_be": 2565,
+      "yoy_change": 0,
+      "trend": "flat"
+    },
     "พระนครศรีอยุธยา": {
       "total_cases": 2,
       "counts_by_year": {
@@ -121,7 +233,49 @@
       "yoy_change": 0,
       "trend": "flat"
     },
-    "สมุทรสาคร": {
+    "ระยอง": {
+      "total_cases": 2,
+      "counts_by_year": {
+        "2565": 0,
+        "2566": 0,
+        "2567": 1,
+        "2568": 1,
+        "2569": 0
+      },
+      "latest_year_be": 2568,
+      "previous_year_be": 2567,
+      "yoy_change": 0,
+      "trend": "flat"
+    },
+    "ลพบุรี": {
+      "total_cases": 2,
+      "counts_by_year": {
+        "2565": 0,
+        "2566": 1,
+        "2567": 1,
+        "2568": 0,
+        "2569": 0
+      },
+      "latest_year_be": 2567,
+      "previous_year_be": 2566,
+      "yoy_change": 0,
+      "trend": "flat"
+    },
+    "สุพรรณบุรี": {
+      "total_cases": 2,
+      "counts_by_year": {
+        "2565": 0,
+        "2566": 0,
+        "2567": 1,
+        "2568": 1,
+        "2569": 0
+      },
+      "latest_year_be": 2568,
+      "previous_year_be": 2567,
+      "yoy_change": 0,
+      "trend": "flat"
+    },
+    "เชียงใหม่": {
       "total_cases": 2,
       "counts_by_year": {
         "2565": 0,
@@ -135,19 +289,19 @@
       "yoy_change": 0,
       "trend": "flat"
     },
-    "สระบุรี": {
+    "เพชรบุรี": {
       "total_cases": 2,
       "counts_by_year": {
         "2565": 0,
-        "2566": 1,
+        "2566": 2,
         "2567": 0,
         "2568": 0,
-        "2569": 1
+        "2569": 0
       },
-      "latest_year_be": 2569,
-      "previous_year_be": 2566,
-      "yoy_change": 0,
-      "trend": "flat"
+      "latest_year_be": 2566,
+      "previous_year_be": null,
+      "yoy_change": null,
+      "trend": "insufficient_data"
     },
     "กาฬสินธุ์": {
       "total_cases": 1,
@@ -159,6 +313,20 @@
         "2569": 1
       },
       "latest_year_be": 2569,
+      "previous_year_be": null,
+      "yoy_change": null,
+      "trend": "insufficient_data"
+    },
+    "ขอนแก่น": {
+      "total_cases": 1,
+      "counts_by_year": {
+        "2565": 0,
+        "2566": 0,
+        "2567": 0,
+        "2568": 1,
+        "2569": 0
+      },
+      "latest_year_be": 2568,
       "previous_year_be": null,
       "yoy_change": null,
       "trend": "insufficient_data"
@@ -177,7 +345,7 @@
       "yoy_change": null,
       "trend": "insufficient_data"
     },
-    "ฉะเชิงเทรา": {
+    "ชัยนาท": {
       "total_cases": 1,
       "counts_by_year": {
         "2565": 0,
@@ -201,20 +369,6 @@
         "2569": 0
       },
       "latest_year_be": 2567,
-      "previous_year_be": null,
-      "yoy_change": null,
-      "trend": "insufficient_data"
-    },
-    "นครปฐม": {
-      "total_cases": 1,
-      "counts_by_year": {
-        "2565": 1,
-        "2566": 0,
-        "2567": 0,
-        "2568": 0,
-        "2569": 0
-      },
-      "latest_year_be": 2565,
       "previous_year_be": null,
       "yoy_change": null,
       "trend": "insufficient_data"
@@ -247,7 +401,7 @@
       "yoy_change": null,
       "trend": "insufficient_data"
     },
-    "ปราจีนบุรี": {
+    "ปัตตานี": {
       "total_cases": 1,
       "counts_by_year": {
         "2565": 0,
@@ -261,58 +415,16 @@
       "yoy_change": null,
       "trend": "insufficient_data"
     },
-    "ระยอง": {
+    "สมุทรสงคราม": {
       "total_cases": 1,
       "counts_by_year": {
         "2565": 0,
-        "2566": 0,
-        "2567": 0,
-        "2568": 1,
-        "2569": 0
-      },
-      "latest_year_be": 2568,
-      "previous_year_be": null,
-      "yoy_change": null,
-      "trend": "insufficient_data"
-    },
-    "ราชบุรี": {
-      "total_cases": 1,
-      "counts_by_year": {
-        "2565": 1,
-        "2566": 0,
+        "2566": 1,
         "2567": 0,
         "2568": 0,
         "2569": 0
       },
-      "latest_year_be": 2565,
-      "previous_year_be": null,
-      "yoy_change": null,
-      "trend": "insufficient_data"
-    },
-    "ลพบุรี": {
-      "total_cases": 1,
-      "counts_by_year": {
-        "2565": 0,
-        "2566": 0,
-        "2567": 1,
-        "2568": 0,
-        "2569": 0
-      },
-      "latest_year_be": 2567,
-      "previous_year_be": null,
-      "yoy_change": null,
-      "trend": "insufficient_data"
-    },
-    "สมุทรปราการ": {
-      "total_cases": 1,
-      "counts_by_year": {
-        "2565": 0,
-        "2566": 0,
-        "2567": 0,
-        "2568": 0,
-        "2569": 1
-      },
-      "latest_year_be": 2569,
+      "latest_year_be": 2566,
       "previous_year_be": null,
       "yoy_change": null,
       "trend": "insufficient_data"
@@ -327,6 +439,34 @@
         "2569": 0
       },
       "latest_year_be": 2568,
+      "previous_year_be": null,
+      "yoy_change": null,
+      "trend": "insufficient_data"
+    },
+    "สุราษฎร์ธานี": {
+      "total_cases": 1,
+      "counts_by_year": {
+        "2565": 0,
+        "2566": 1,
+        "2567": 0,
+        "2568": 0,
+        "2569": 0
+      },
+      "latest_year_be": 2566,
+      "previous_year_be": null,
+      "yoy_change": null,
+      "trend": "insufficient_data"
+    },
+    "อุดรธานี": {
+      "total_cases": 1,
+      "counts_by_year": {
+        "2565": 0,
+        "2566": 1,
+        "2567": 0,
+        "2568": 0,
+        "2569": 0
+      },
+      "latest_year_be": 2566,
       "previous_year_be": null,
       "yoy_change": null,
       "trend": "insufficient_data"
@@ -346,20 +486,6 @@
       "trend": "insufficient_data"
     },
     "เชียงราย": {
-      "total_cases": 1,
-      "counts_by_year": {
-        "2565": 0,
-        "2566": 0,
-        "2567": 0,
-        "2568": 0,
-        "2569": 1
-      },
-      "latest_year_be": 2569,
-      "previous_year_be": null,
-      "yoy_change": null,
-      "trend": "insufficient_data"
-    },
-    "เชียงใหม่": {
       "total_cases": 1,
       "counts_by_year": {
         "2565": 0,
@@ -462,6 +588,31 @@
         }
       ]
     },
+    "ขอนแก่น": {
+      "2568": [
+        {
+          "year_be": 2568,
+          "year_ad": 2025,
+          "province": "ขอนแก่น",
+          "district": "กระนวน",
+          "subdistrict": "ไม่ระบุ",
+          "location_name": "อ.กระนวน จ.ขอนแก่น",
+          "latitude": 16.4419,
+          "longitude": 102.836,
+          "location_precision": "province",
+          "category": "สารพิษ",
+          "case_title": "ชาวบ้านร้องเรียนโรงงานสารเคมีปล่อยน้ำเสียซึมลงที่นานานกว่า 4 ปี",
+          "summary": "[สารพิษ/สารเคมี] สำนักงานสิ่งแวดล้อมจังหวัดตรวจสอบพบน้ำเสียซึมออกนอกโรงงานขายสารเคมีลงพื้นที่เกษตรของชาวบ้าน",
+          "impact": "ไม่ระบุ",
+          "legal_status": "อยู่ระหว่างตรวจสอบแก้ไข",
+          "incident_date": "2568",
+          "source_id": 34,
+          "source_url": "https://www.thairath.co.th/news/local/northeast/2932077",
+          "source_title": "ไทยรัฐออนไลน์ (เสริมข้อมูลเขต สคพ.10 เนื่องจากเว็บ สคพ.10 เชื่อมต่อไม่ได้ชั่วคราว)",
+          "id": 67
+        }
+      ]
+    },
     "จันทบุรี": {
       "2569": [
         {
@@ -510,9 +661,76 @@
           "source_url": "ไม่ระบุ (รวบรวมจาก Google Search 2565-2569)",
           "source_title": "เจ้าหน้าที่สนธิกำลังบุกค้นโรงงานรีไซเคิลฉะเชิงเทรา พบกากอุตสาหกรรมอิเล็กทรอนิกส์จำนวนมาก ลักลอบทิ้งข้ามจังหวัด"
         }
+      ],
+      "2567": [
+        {
+          "year_be": 2567,
+          "year_ad": 2024,
+          "province": "ฉะเชิงเทรา",
+          "district": "สนามชัยเขต",
+          "subdistrict": "ท่ากระดาน",
+          "location_name": "หมู่ 1 ต.ท่ากระดาน อ.สนามชัยเขต จ.ฉะเชิงเทรา",
+          "latitude": 13.6904,
+          "longitude": 101.0779,
+          "location_precision": "province",
+          "category": "ขยะอุตสาหกรรม",
+          "case_title": "ลักลอบทิ้งกากของเสีย หมู่ 1 ต.ท่ากระดาน อ.สนามชัยเขต",
+          "summary": "สคพ.13 ติดตามตรวจสอบการลักลอบทิ้งกากของเสียพื้นที่ อ.สนามชัยเขต",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ดำเนินการต่อเนื่อง",
+          "incident_date": "2567-05-02",
+          "source_id": 35,
+          "source_url": "https://epo13.pcd.go.th/th/download/?file=oJM3MRkjoF5aBUD1nGA4Z3NloGM3Axj2oGWaZaDmnGq4ZKNkoGS3ZxjloGEaZaDjnGW4YKNkoGO3BHjmoGyaZ3D2nGM4ZaNloGA3A0jkoGSaZKDlnGW4AUNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGI4AaNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=เล่มรายงานประจำปี 2567 - สคพ&t=GTMgq2qxqS9cMUug",
+          "source_title": "รายงานผลการดำเนินงานประจำปี พ.ศ. 2567 สคพ.13 (หน้า 110)",
+          "id": 73
+        }
       ]
     },
     "ชลบุรี": {
+      "2566": [
+        {
+          "year_be": 2566,
+          "year_ad": 2023,
+          "province": "ชลบุรี",
+          "district": "บางละมุง",
+          "subdistrict": "เขาไม้แก้ว",
+          "location_name": "ที่ดินเอกชน หมู่ 2 ต.เขาไม้แก้ว อ.บางละมุง จ.ชลบุรี",
+          "latitude": 13.3611,
+          "longitude": 100.9847,
+          "location_precision": "province",
+          "category": "ขยะอุตสาหกรรม",
+          "case_title": "ลักลอบทิ้งวัสดุไม่ใช้แล้วในพื้นที่เอกชน หมู่ 2 ต.เขาไม้แก้ว อ.บางละมุง",
+          "summary": "สคพ.13 ตรวจสอบการลักลอบทิ้งวัสดุไม่ใช้แล้วในพื้นที่เอกชน",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ยุติเรื่อง",
+          "incident_date": "2566-11-13",
+          "source_id": 35,
+          "source_url": "https://epo13.pcd.go.th/th/download/?file=oJM3MRkjoF5aBUD1nGA4Z3NloGM3Axj2oGWaZaDmnGq4ZKNkoGS3ZxjloGEaZaDjnGW4YKNkoGO3BHjmoGyaZ3D2nGM4ZaNloGA3A0jkoGSaZKDlnGW4AUNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGI4AaNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=เล่มรายงานประจำปี 2567 - สคพ&t=GTMgq2qxqS9cMUug",
+          "source_title": "รายงานผลการดำเนินงานประจำปี พ.ศ. 2567 สคพ.13 (หน้า 109)",
+          "id": 76
+        },
+        {
+          "year_be": 2566,
+          "year_ad": 2023,
+          "province": "ชลบุรี",
+          "district": "ศรีราชา",
+          "subdistrict": "ทุ่งสุขลา",
+          "location_name": "บมจ.เอสซีจี เจดับเบิ้ลยูดี โลจิสติกส์ ต.ทุ่งสุขลา อ.ศรีราชา จ.ชลบุรี",
+          "latitude": 13.3611,
+          "longitude": 100.9847,
+          "location_precision": "province",
+          "category": "สารพิษ",
+          "case_title": "เพลิงไหม้ตู้บรรจุสารเคมี บมจ.เอสซีจี เจดับเบิ้ลยูดี โลจิสติกส์ ท่าเรือแหลมฉบัง",
+          "summary": "[สารพิษ/สารเคมี] เหตุเพลิงไหม้ตู้บรรจุสารเคมีในเขตเทศบาลนครแหลมฉบัง (ตาราง 5-1 ลำดับที่ 16)",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ตรวจสอบแล้วเสร็จ",
+          "incident_date": "2566-08-29",
+          "source_id": 36,
+          "source_url": "https://epo13.pcd.go.th/th/download/?file=oJM3MRkjoF5aAUDjnGu4BUNjoGM3BHjkoGIaZKDknGq4ZKNmoGO3A0jloGEaZaDjnGW4YKN2oGE3Z0j0oGqaAKD5nGS4AKNkoGS3A0jkoGAaZUD3nGW4AUNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGI4AaNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=เล่มรายงานสถานการณ์สิ่งแวดล้อมภาคตะวันออกปี 2566&t=GTMgq2qxqS9cMUug",
+          "source_title": "รายงานสถานการณ์สิ่งแวดล้อมภาคตะวันออก ปี 2566 สคพ.13 (ตาราง 5-1 หน้า 78)",
+          "id": 77
+        }
+      ],
       "2567": [
         {
           "id": 5,
@@ -555,6 +773,90 @@
           "source_id": 17,
           "source_url": "ไม่ระบุ (อ้างอิง BBC / สำนักข่าวอิศรา / PPTV - คดีกากแคดเมียม 2567)",
           "source_title": "คดีกากแคดเมียม 15,000 ตัน (BBC, สำนักข่าวอิศรา, PPTV)"
+        },
+        {
+          "year_be": 2567,
+          "year_ad": 2024,
+          "province": "ชลบุรี",
+          "district": "บ้านบึง",
+          "subdistrict": "มาบไผ่",
+          "location_name": "ที่ดินเอกชน ต.มาบไผ่ อ.บ้านบึง จ.ชลบุรี",
+          "latitude": 13.3611,
+          "longitude": 100.9847,
+          "location_precision": "province",
+          "category": "ขยะอุตสาหกรรม",
+          "case_title": "นำเศษวัสดุอุตสาหกรรมมีกลิ่นเหม็นถมในที่ดินเอกชน ต.มาบไผ่",
+          "summary": "สคพ.13 ตรวจสอบการนำเศษวัสดุอุตสาหกรรมมาถมที่ดินเอกชน",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ยุติเรื่อง",
+          "incident_date": "2567-07-26",
+          "source_id": 35,
+          "source_url": "https://epo13.pcd.go.th/th/download/?file=oJM3MRkjoF5aBUD1nGA4Z3NloGM3Axj2oGWaZaDmnGq4ZKNkoGS3ZxjloGEaZaDjnGW4YKNkoGO3BHjmoGyaZ3D2nGM4ZaNloGA3A0jkoGSaZKDlnGW4AUNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGI4AaNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=เล่มรายงานประจำปี 2567 - สคพ&t=GTMgq2qxqS9cMUug",
+          "source_title": "รายงานผลการดำเนินงานประจำปี พ.ศ. 2567 สคพ.13 (หน้า 110)",
+          "id": 68
+        },
+        {
+          "year_be": 2567,
+          "year_ad": 2024,
+          "province": "ชลบุรี",
+          "district": "บ้านบึง",
+          "subdistrict": "คลองกิ่ว",
+          "location_name": "ลำรางสาธารณะ หมู่ 4 ต.คลองกิ่ว อ.บ้านบึง จ.ชลบุรี",
+          "latitude": 13.3611,
+          "longitude": 100.9847,
+          "location_precision": "province",
+          "category": "ขยะอุตสาหกรรม",
+          "case_title": "ลักลอบทิ้งของเสียสารเคมีลงลำรางสาธารณะ หมู่ 4 ต.คลองกิ่ว อ.บ้านบึง",
+          "summary": "[ขยะอุตสาหกรรม/สารพิษ] ร้องเรียนน้ำในลำรางสาธารณะสีดำและมีกลิ่นสารเคมี คาดว่ามีผู้ลักลอบทิ้งของเสีย",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ดำเนินการต่อเนื่อง",
+          "incident_date": "2567-07-04",
+          "source_id": 35,
+          "source_url": "https://epo13.pcd.go.th/th/download/?file=oJM3MRkjoF5aBUD1nGA4Z3NloGM3Axj2oGWaZaDmnGq4ZKNkoGS3ZxjloGEaZaDjnGW4YKNkoGO3BHjmoGyaZ3D2nGM4ZaNloGA3A0jkoGSaZKDlnGW4AUNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGI4AaNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=เล่มรายงานประจำปี 2567 - สคพ&t=GTMgq2qxqS9cMUug",
+          "source_title": "รายงานผลการดำเนินงานประจำปี พ.ศ. 2567 สคพ.13 (หน้า 110)",
+          "id": 69
+        },
+        {
+          "year_be": 2567,
+          "year_ad": 2024,
+          "province": "ชลบุรี",
+          "district": "พนัสนิคม",
+          "subdistrict": "หนองเหียง",
+          "location_name": "บจ.ซี.อี.โอ. อินเตอร์เนชั่นแนล เวสต์ ต.หนองเหียง อ.พนัสนิคม จ.ชลบุรี",
+          "latitude": 13.3611,
+          "longitude": 100.9847,
+          "location_precision": "province",
+          "category": "ขยะอุตสาหกรรม",
+          "case_title": "ตรวจสอบโรงงานทิ้งกากของเสียอุตสาหกรรม บจ.ซี.อี.โอ. อินเตอร์เนชั่นแนล เวสต์",
+          "summary": "สคพ.13 ลงพื้นที่ตรวจสอบกรณีโรงงานทิ้งกากของเสียอุตสาหกรรม ต.หนองเหียง อ.พนัสนิคม",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ดำเนินการต่อเนื่อง",
+          "incident_date": "2567-06-17",
+          "source_id": 35,
+          "source_url": "https://epo13.pcd.go.th/th/download/?file=oJM3MRkjoF5aBUD1nGA4Z3NloGM3Axj2oGWaZaDmnGq4ZKNkoGS3ZxjloGEaZaDjnGW4YKNkoGO3BHjmoGyaZ3D2nGM4ZaNloGA3A0jkoGSaZKDlnGW4AUNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGI4AaNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=เล่มรายงานประจำปี 2567 - สคพ&t=GTMgq2qxqS9cMUug",
+          "source_title": "รายงานผลการดำเนินงานประจำปี พ.ศ. 2567 สคพ.13 (หน้า 110)",
+          "id": 70
+        },
+        {
+          "year_be": 2567,
+          "year_ad": 2024,
+          "province": "ชลบุรี",
+          "district": "ศรีราชา",
+          "subdistrict": "บ่อวิน",
+          "location_name": "บมจ.ทาทา สตีล การผลิต (ประเทศไทย) ต.บ่อวิน อ.ศรีราชา จ.ชลบุรี",
+          "latitude": 13.3611,
+          "longitude": 100.9847,
+          "location_precision": "province",
+          "category": "ขยะอุตสาหกรรม",
+          "case_title": "เพลิงไหม้ถังเก็บวัสดุไม่ใช้แล้ว บมจ.ทาทา สตีล ต.บ่อวิน",
+          "summary": "สคพ.13 ตรวจสอบเหตุเพลิงไหม้ถังเก็บวัสดุไม่ใช้แล้ว",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ยุติเรื่อง",
+          "incident_date": "2567-05-27",
+          "source_id": 35,
+          "source_url": "https://epo13.pcd.go.th/th/download/?file=oJM3MRkjoF5aBUD1nGA4Z3NloGM3Axj2oGWaZaDmnGq4ZKNkoGS3ZxjloGEaZaDjnGW4YKNkoGO3BHjmoGyaZ3D2nGM4ZaNloGA3A0jkoGSaZKDlnGW4AUNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGI4AaNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=เล่มรายงานประจำปี 2567 - สคพ&t=GTMgq2qxqS9cMUug",
+          "source_title": "รายงานผลการดำเนินงานประจำปี พ.ศ. 2567 สคพ.13 (หน้า 110)",
+          "id": 71
         }
       ],
       "2569": [
@@ -665,6 +967,31 @@
         }
       ]
     },
+    "ชัยนาท": {
+      "2566": [
+        {
+          "year_be": 2566,
+          "year_ad": 2023,
+          "province": "ชัยนาท",
+          "district": "มโนรมย์",
+          "subdistrict": "ไร่พัฒนา",
+          "location_name": "หมู่ 1 ต.ไร่พัฒนา อ.มโนรมย์ จ.ชัยนาท",
+          "latitude": 15.1852,
+          "longitude": 100.1251,
+          "location_precision": "province",
+          "category": "สารพิษ",
+          "case_title": "ลักลอบทิ้งสารเคมีในที่ดินส่วนบุคคล ต.ไร่พัฒนา อ.มโนรมย์ จ.ชัยนาท",
+          "summary": "[สารพิษ/สารเคมี] EPU5 ลงพื้นที่ตรวจสอบข้อเท็จจริงกรณีมีการทิ้งสารเคมีในที่ดินส่วนบุคคล",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ตรวจสอบแล้วเสร็จ",
+          "incident_date": "2566-05-08",
+          "source_id": 27,
+          "source_url": "https://epo05.pcd.go.th/attachment/iu/download.php?WP=qUIcnKt2pQEgZaqCGWOghJstqTgcWat4pQIgBUp3GQEgG2rDqYyc4Uux",
+          "source_title": "รายงานประจำปีงบประมาณ พ.ศ. 2566 สคพ.5 (หน้า 43)",
+          "id": 53
+        }
+      ]
+    },
     "ตาก": {
       "2567": [
         {
@@ -712,6 +1039,138 @@
           "source_id": 15,
           "source_url": "ไม่ระบุ (รวบรวมจาก Google Search 2565-2569)",
           "source_title": "ตำรวจป่าไม้บุกจับโรงงานเถื่อนนครปฐมซุกขยะอิเล็กทรอนิกส์จำนวนมาก"
+        }
+      ],
+      "2566": [
+        {
+          "year_be": 2566,
+          "year_ad": 2023,
+          "province": "นครปฐม",
+          "district": "สามพราน",
+          "subdistrict": "ตลาดจินดา",
+          "location_name": "ต.ตลาดจินดา อ.สามพราน จ.นครปฐม",
+          "latitude": 13.8199,
+          "longitude": 100.0622,
+          "location_precision": "province",
+          "category": "สารพิษ",
+          "case_title": "รถบรรทุกสารเคมี บ.เคมลิ้งค์ จำกัด พลิกคว่ำ ต.ตลาดจินดา",
+          "summary": "[สารพิษ/สารเคมี] EPU5 ตรวจสอบผลกระทบด้านสิ่งแวดล้อมจากเหตุรถบรรทุกสารเคมีพลิกคว่ำ",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ตรวจสอบแล้วเสร็จ",
+          "incident_date": "2566-10-25",
+          "source_id": 26,
+          "source_url": "https://epo05.pcd.go.th/attachment/iu/download.php?WP=qUIcnKt2pQEgZaqCGWOghJstqTgcWat0pQqgZKp4GQEgG2rDqYyc4Uux",
+          "source_title": "รายงานประจำปีงบประมาณ พ.ศ. 2567 สคพ.5 (หน้า 63)",
+          "id": 52
+        },
+        {
+          "year_be": 2566,
+          "year_ad": 2023,
+          "province": "นครปฐม",
+          "district": "บางเลน",
+          "subdistrict": "ไผ่หูช้าง",
+          "location_name": "หมู่ 7 ต.ไผ่หูช้าง อ.บางเลน จ.นครปฐม",
+          "latitude": 13.8199,
+          "longitude": 100.0622,
+          "location_precision": "province",
+          "category": "ขยะอุตสาหกรรม",
+          "case_title": "ลักลอบทิ้งกากของเสีย หมู่ 7 ต.ไผ่หูช้าง อ.บางเลน",
+          "summary": "EPU5 ลงพื้นที่ตรวจสอบข้อเท็จจริงกรณีลักลอบทิ้งกากของเสีย",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ตรวจสอบแล้วเสร็จ",
+          "incident_date": "2566-05-09",
+          "source_id": 27,
+          "source_url": "https://epo05.pcd.go.th/attachment/iu/download.php?WP=qUIcnKt2pQEgZaqCGWOghJstqTgcWat4pQIgBUp3GQEgG2rDqYyc4Uux",
+          "source_title": "รายงานประจำปีงบประมาณ พ.ศ. 2566 สคพ.5 (หน้า 43)",
+          "id": 54
+        },
+        {
+          "year_be": 2566,
+          "year_ad": 2023,
+          "province": "นครปฐม",
+          "district": "ดอนตูม",
+          "subdistrict": "ห้วยด้วน",
+          "location_name": "บริษัท พีเคเอ พลาสติก จำกัด ต.ห้วยด้วน อ.ดอนตูม จ.นครปฐม",
+          "latitude": 13.8199,
+          "longitude": 100.0622,
+          "location_precision": "province",
+          "category": "ขยะอุตสาหกรรม",
+          "case_title": "เพลิงไหม้ บริษัท พีเคเอ พลาสติก จำกัด ต.ห้วยด้วน อ.ดอนตูม",
+          "summary": "EPU5 ตรวจสอบผลกระทบด้านสิ่งแวดล้อมจากเหตุเพลิงไหม้โรงงานพลาสติก",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ตรวจสอบแล้วเสร็จ",
+          "incident_date": "2566-03-16",
+          "source_id": 27,
+          "source_url": "https://epo05.pcd.go.th/attachment/iu/download.php?WP=qUIcnKt2pQEgZaqCGWOghJstqTgcWat4pQIgBUp3GQEgG2rDqYyc4Uux",
+          "source_title": "รายงานประจำปีงบประมาณ พ.ศ. 2566 สคพ.5 (หน้า 43)",
+          "id": 55
+        }
+      ],
+      "2567": [
+        {
+          "year_be": 2567,
+          "year_ad": 2024,
+          "province": "นครปฐม",
+          "district": "เมืองนครปฐม",
+          "subdistrict": "โพรงมะเดื่อ",
+          "location_name": "หมู่ 13 ต.โพรงมะเดื่อ อ.เมืองนครปฐม จ.นครปฐม",
+          "latitude": 13.8199,
+          "longitude": 100.0622,
+          "location_precision": "province",
+          "category": "ขยะอุตสาหกรรม",
+          "case_title": "หลอมหล่อเศษอะลูมิเนียมโดยไม่ได้รับอนุญาต พบตะกรันอะลูมิเนียมดรอส",
+          "summary": "[ขยะอุตสาหกรรม/สารพิษ] EPU5 ร่วมตรวจสอบการประกอบกิจการหลอมหล่อเศษอะลูมิเนียมเถื่อนและพบกากตะกรันอะลูมิเนียมดรอส",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ตรวจสอบแล้วเสร็จ",
+          "incident_date": "2567-08-11",
+          "source_id": 26,
+          "source_url": "https://epo05.pcd.go.th/attachment/iu/download.php?WP=qUIcnKt2pQEgZaqCGWOghJstqTgcWat0pQqgZKp4GQEgG2rDqYyc4Uux",
+          "source_title": "รายงานประจำปีงบประมาณ พ.ศ. 2567 สคพ.5 (หน้า 65)",
+          "id": 48
+        }
+      ],
+      "2568": [
+        {
+          "year_be": 2568,
+          "year_ad": 2025,
+          "province": "นครปฐม",
+          "district": "ดอนตูม",
+          "subdistrict": "ห้วยด้วน",
+          "location_name": "บริเวณบ่อดิน ต.ห้วยด้วน อ.ดอนตูม จ.นครปฐม",
+          "latitude": 13.8199,
+          "longitude": 100.0622,
+          "location_precision": "province",
+          "category": "ขยะอุตสาหกรรม",
+          "case_title": "ลักลอบทิ้งกากเคมีอุตสาหกรรมบริเวณบ่อดิน ต.ห้วยด้วน อ.ดอนตูม (เกิดซ้ำปี 2566-2568)",
+          "summary": "[ขยะอุตสาหกรรม/สารพิษ] สคพ.5 ตรวจสอบและแก้ไขปัญหาเรื่องร้องเรียนการลักลอบทิ้งกากเคมีอุตสาหกรรมในบ่อดิน ต.ห้วยด้วน (พบเหตุต่อเนื่องตั้งแต่ 4 เม.ย. 2566, 6 ก.ย. 2567 และปี 2568)",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ตรวจสอบและแก้ไขจนยุติเรื่อง",
+          "incident_date": "2568",
+          "source_id": 25,
+          "source_url": "https://epo05.pcd.go.th/attachment/iu/download.php?WP=qUIcnKt2pQEgZaqCGWOghJstqTgcWat4pQMgA3p5GQEgG2rDqYyc4Uux",
+          "source_title": "รายงานประจำปีงบประมาณ พ.ศ. 2568 สคพ.5 (หน้า 44)",
+          "id": 45
+        },
+        {
+          "year_be": 2568,
+          "year_ad": 2025,
+          "province": "นครปฐม",
+          "district": "บางเลน",
+          "subdistrict": "บางภาษี",
+          "location_name": "ต.บางภาษี อ.บางเลน จ.นครปฐม",
+          "latitude": 13.8199,
+          "longitude": 100.0622,
+          "location_precision": "province",
+          "category": "ขยะอุตสาหกรรม",
+          "case_title": "ตั้งโรงงานคัดแยกขยะโดยไม่ได้รับอนุญาต ต.บางภาษี อ.บางเลน",
+          "summary": "สคพ.5 ตรวจสอบเรื่องร้องเรียนการตั้งโรงงานคัดแยกขยะโดยไม่ได้รับอนุญาต",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ตรวจสอบและแก้ไขจนยุติเรื่อง",
+          "incident_date": "2568",
+          "source_id": 25,
+          "source_url": "https://epo05.pcd.go.th/attachment/iu/download.php?WP=qUIcnKt2pQEgZaqCGWOghJstqTgcWat4pQMgA3p5GQEgG2rDqYyc4Uux",
+          "source_title": "รายงานประจำปีงบประมาณ พ.ศ. 2568 สคพ.5 (หน้า 44)",
+          "id": 46
         }
       ]
     },
@@ -766,6 +1225,29 @@
       ]
     },
     "ปราจีนบุรี": {
+      "2565": [
+        {
+          "year_be": 2565,
+          "year_ad": 2022,
+          "province": "ปราจีนบุรี",
+          "district": "ศรีมหาโพธิ",
+          "subdistrict": "ท่าตูม",
+          "location_name": "คลองรั้งและคลองชะลองแวง ต.ท่าตูม อ.ศรีมหาโพธิ จ.ปราจีนบุรี",
+          "latitude": 14.0509,
+          "longitude": 101.3727,
+          "location_precision": "province",
+          "category": "สารพิษ",
+          "case_title": "น้ำมันยางดำ บ.เนชั่นแนล พาวเวอร์ แพลนท์ 5 เอ จำกัด รั่วไหลลงคลองรั้ง ปลาตาย",
+          "summary": "[สารพิษ/สารเคมี] ท่อส่งน้ำมันยางดำรั่วไหลลงคลองรั้งและคลองชะลองแวง ทำให้ปลาตาย คพ.และ สคพ.7 เก็บตัวอย่างน้ำและสั่งฟื้นฟูคลอง",
+          "impact": "ไม่ระบุ",
+          "legal_status": "กักเก็บและฟื้นฟูแหล่งน้ำ",
+          "incident_date": "2565-03-05",
+          "source_id": 30,
+          "source_url": "https://epo07.pcd.go.th/th/download/?file=oJM3MRkjoF5aZaDmnGq4ZaN1oGq3BRjmoGWaAaD5nGM4ZKNjoGS3ZxjjoGAaZaDjnGW4YKN0oGy3BRjloGAaA3D4nGA4ZaN2oGy3AxjkoGOaZKDlnGO4Z3NloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGy4AKNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=รายงานสถานการณ์คุณภาพสิ่งแวดล้อม ปี2565&t=GTMgq2qxqS9cMUug",
+          "source_title": "รายงานสถานการณ์คุณภาพสิ่งแวดล้อม ปี พ.ศ. 2565 สคพ.7 (หน้า 65)",
+          "id": 59
+        }
+      ],
       "2567": [
         {
           "id": 20,
@@ -787,6 +1269,31 @@
           "source_id": 15,
           "source_url": "ไม่ระบุ (รวบรวมจาก Google Search 2565-2569)",
           "source_title": "CIB จับลักลอบขนและครอบครองขยะอิเล็กทรอนิกส์ โดยไม่ได้รับอนุญาต (ปราจีนบุรี)"
+        }
+      ]
+    },
+    "ปัตตานี": {
+      "2567": [
+        {
+          "year_be": 2567,
+          "year_ad": 2024,
+          "province": "ปัตตานี",
+          "district": "เมืองปัตตานี",
+          "subdistrict": "ตะลุโบะ",
+          "location_name": "โรงผลิตน้ำแข็งหลอด หมู่ 1 ต.ตะลุโบะ อ.เมืองปัตตานี จ.ปัตตานี",
+          "latitude": 6.8695,
+          "longitude": 101.2505,
+          "location_precision": "province",
+          "category": "สารพิษ",
+          "case_title": "แอมโมเนียรั่วไหลจากโรงผลิตน้ำแข็งหลอด ต.ตะลุโบะ อ.เมืองปัตตานี",
+          "summary": "[สารพิษ/สารเคมี] วาล์วท่อส่งแอมโมเนียรั่วไหลแพร่กระจายออกนอกโรงงาน ต้นไม้ใกล้รั้วมีรอยไหม้ (ปีงบประมาณ 2568)",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ตรวจสอบและแก้ไขแล้ว",
+          "incident_date": "2567-11-13",
+          "source_id": 39,
+          "source_url": "https://epo16.pcd.go.th/th/download/?file=oJM3MRkjoF5aAUD4nGM4A3NmoGS3ZxjmoGyaAaD3nGq4ZKN0oGO3Z0jloGMaZaDjnGW4YKNloGW3BRj4oGOaZKDlnGA4BKN2oGq3A0jkoGEaZUDmnGW4AaNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGI4ZaNloF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=รายงานผลการดำเนินงาน 2568&t=GTMgq2qxqS9cMUug",
+          "source_title": "รายงานผลการดำเนินงาน ปี 2568 สคพ.16 (หน้า 3-32)",
+          "id": 83
         }
       ]
     },
@@ -839,6 +1346,29 @@
       ]
     },
     "ระยอง": {
+      "2567": [
+        {
+          "year_be": 2567,
+          "year_ad": 2024,
+          "province": "ระยอง",
+          "district": "เมืองระยอง",
+          "subdistrict": "มาบตาพุด",
+          "location_name": "บ.มาบตาพุดแทงค์ เทอร์มินัล จำกัด ต.มาบตาพุด อ.เมืองระยอง จ.ระยอง",
+          "latitude": 12.6814,
+          "longitude": 101.2816,
+          "location_precision": "province",
+          "category": "สารพิษ",
+          "case_title": "เพลิงไหม้ถังเก็บวัตถุดิบ บ.มาบตาพุดแทงค์ เทอร์มินัล จำกัด",
+          "summary": "[สารพิษ/สารเคมี] สคพ.13 ตรวจสอบไอระเหยสารเคมีจากเหตุเพลิงไหม้ถังเก็บวัตถุดิบ",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ยุติเรื่อง",
+          "incident_date": "2567-05-09",
+          "source_id": 35,
+          "source_url": "https://epo13.pcd.go.th/th/download/?file=oJM3MRkjoF5aBUD1nGA4Z3NloGM3Axj2oGWaZaDmnGq4ZKNkoGS3ZxjloGEaZaDjnGW4YKNkoGO3BHjmoGyaZ3D2nGM4ZaNloGA3A0jkoGSaZKDlnGW4AUNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGI4AaNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=เล่มรายงานประจำปี 2567 - สคพ&t=GTMgq2qxqS9cMUug",
+          "source_title": "รายงานผลการดำเนินงานประจำปี พ.ศ. 2567 สคพ.13 (หน้า 110)",
+          "id": 72
+        }
+      ],
       "2568": [
         {
           "id": 25,
@@ -886,9 +1416,97 @@
           "source_url": "https://www.sarakadee.com/2022/05/09/%E0%B8%AB%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%9E%E0%B8%B8/",
           "source_title": "กรณีห้วยน้ำพุ จ.ราชบุรี (นิตยสารสารคดี)"
         }
+      ],
+      "2566": [
+        {
+          "year_be": 2566,
+          "year_ad": 2023,
+          "province": "ราชบุรี",
+          "district": "ปากท่อ",
+          "subdistrict": "ทุ่งหลวง",
+          "location_name": "ใกล้แหล่งน้ำขุมเหมืองเขาพระเอก ต.ทุ่งหลวง อ.ปากท่อ จ.ราชบุรี",
+          "latitude": 13.5283,
+          "longitude": 99.8134,
+          "location_precision": "province",
+          "category": "สารพิษ",
+          "case_title": "ลักลอบทิ้งสารเคมีกรดสูง (pH 1) ใกล้ขุมเหมืองเขาพระเอก อ.ปากท่อ",
+          "summary": "[สารพิษ/สารเคมี] พบคราบสารเคมีสีขาวเหลืองยาวประมาณ 80 เมตร จนถึงแหล่งน้ำขุมเหมือง ค่า pH ในดินเท่ากับ 1 (กรดสูง) เก็บตัวอย่างดินตรวจวิเคราะห์และพิสูจน์แหล่งที่มา",
+          "impact": "ไม่ระบุ",
+          "legal_status": "เก็บตัวอย่างตรวจวิเคราะห์และสืบหาผู้กระทำผิด",
+          "incident_date": "2566-12-26",
+          "source_id": 31,
+          "source_url": "https://epo08.pcd.go.th/th/download/?file=rTMjMT1jql5ZBJ01Mmq0Azx3rQyjZz02qmIZAz0kMmq0ZJx1rQOjAT0lqmEZZz0jMmW0YJxmrQyjAz01qmEZYJ1yM2k0nJyzrP9jMJ1fq2yZMz0iM3I0nJxjrQMjZJ0iq2EZLJ1iM2k0pTy1rP8WewEb3Q&n=รายงานสถานการณ์สิ่งแวดล้อม ประจำปี พ&t=GTMgq2qxqS9cMUug",
+          "source_title": "รายงานสถานการณ์สิ่งแวดล้อม สคพ.8 (หน้า 77)",
+          "id": 60
+        },
+        {
+          "year_be": 2566,
+          "year_ad": 2023,
+          "province": "ราชบุรี",
+          "district": "โพธาราม",
+          "subdistrict": "หนองกวาง",
+          "location_name": "ที่ดินเอกชน 2,000 ไร่ ต.หนองกวาง อ.โพธาราม จ.ราชบุรี",
+          "latitude": 13.5283,
+          "longitude": 99.8134,
+          "location_precision": "province",
+          "category": "ขยะอุตสาหกรรม",
+          "case_title": "ลักลอบทิ้งของเหลวไม่ทราบชนิดพื้นที่ ต.หนองกวาง อ.โพธาราม",
+          "summary": "[ขยะอุตสาหกรรม/สารพิษ] สคพ.8 และกรมทรัพยากรน้ำบาดาลตรวจการปนเปื้อนน้ำใต้ดิน พนักงานสอบสวน สภ.จอมบึง สอบสวนข้อเท็จจริงและรายงาน กมธ.การอุตสาหกรรม",
+          "impact": "ไม่ระบุ",
+          "legal_status": "อยู่ระหว่างสอบสวน (สภ.จอมบึง)",
+          "incident_date": "2566-12-08",
+          "source_id": 31,
+          "source_url": "https://epo08.pcd.go.th/th/download/?file=rTMjMT1jql5ZBJ01Mmq0Azx3rQyjZz02qmIZAz0kMmq0ZJx1rQOjAT0lqmEZZz0jMmW0YJxmrQyjAz01qmEZYJ1yM2k0nJyzrP9jMJ1fq2yZMz0iM3I0nJxjrQMjZJ0iq2EZLJ1iM2k0pTy1rP8WewEb3Q&n=รายงานสถานการณ์สิ่งแวดล้อม ประจำปี พ&t=GTMgq2qxqS9cMUug",
+          "source_title": "รายงานสถานการณ์สิ่งแวดล้อม สคพ.8 (หน้า 76-77)",
+          "id": 61
+        },
+        {
+          "year_be": 2566,
+          "year_ad": 2023,
+          "province": "ราชบุรี",
+          "district": "ปากท่อ",
+          "subdistrict": "ดอนทราย",
+          "location_name": "โรงงานผลิตอาหารสัตว์ ต.ดอนทราย อ.ปากท่อ จ.ราชบุรี",
+          "latitude": 13.5283,
+          "longitude": 99.8134,
+          "location_precision": "province",
+          "category": "สารพิษ",
+          "case_title": "น้ำมันเชื้อเพลิงรั่วไหลจากโรงงานผลิตอาหารสัตว์ลงคลองปากท่อ",
+          "summary": "[สารพิษ/น้ำมันรั่วไหล] ท่อน้ำมันแตกไหลลงคลองปากท่อ สอจ.ราชบุรี สั่งวางทุ่นดูดซับน้ำมัน 4 ชั้น และเก็บกู้ส่งกำจัด",
+          "impact": "ไม่ระบุ",
+          "legal_status": "เก็บกู้และวางทุ่นป้องกันแล้ว",
+          "incident_date": "2566",
+          "source_id": 31,
+          "source_url": "https://epo08.pcd.go.th/th/download/?file=rTMjMT1jql5ZBJ01Mmq0Azx3rQyjZz02qmIZAz0kMmq0ZJx1rQOjAT0lqmEZZz0jMmW0YJxmrQyjAz01qmEZYJ1yM2k0nJyzrP9jMJ1fq2yZMz0iM3I0nJxjrQMjZJ0iq2EZLJ1iM2k0pTy1rP8WewEb3Q&n=รายงานสถานการณ์สิ่งแวดล้อม ประจำปี พ&t=GTMgq2qxqS9cMUug",
+          "source_title": "รายงานสถานการณ์สิ่งแวดล้อม สคพ.8 (หน้า 76)",
+          "id": 62
+        }
       ]
     },
     "ลพบุรี": {
+      "2566": [
+        {
+          "year_be": 2566,
+          "year_ad": 2023,
+          "province": "ลพบุรี",
+          "district": "ท่าวุ้ง",
+          "subdistrict": "ท่าวุ้ง",
+          "location_name": "หมู่ 5 ต.ท่าวุ้ง อ.ท่าวุ้ง จ.ลพบุรี",
+          "latitude": 14.7995,
+          "longitude": 100.6534,
+          "location_precision": "province",
+          "category": "ขยะอุตสาหกรรม",
+          "case_title": "เพลิงไหม้สถานที่กำจัดขยะมูลฝอย เทศบาลตำบลท่าวุ้ง อ.ท่าวุ้ง จ.ลพบุรี",
+          "summary": "[ขยะอุตสาหกรรม/มลพิษบ่อขยะ] EPU7 ลงพื้นที่ตรวจสอบเหตุเพลิงไหม้ (1 ใน 5 เหตุเพลิงไหม้บ่อขยะปี 2566 ในเขต สคพ.7 ร่วมกับนครนายก ปราจีนบุรี และสระแก้ว)",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ตรวจสอบและควบคุมเพลิงแล้ว",
+          "incident_date": "2566-03-08",
+          "source_id": 29,
+          "source_url": "https://epo07.pcd.go.th/th/download/?file=oJM3MRkjoF5aZKDjnGA4BKNkoGO3A0jloGEaA3DmnGq4ZKNkoGO3ZHjloGIaZaDjnGW4YKN2oGO3ARj1oGyaBKD2nGW4AUN3oGA3A0jkoGSaZUDknGW4AKNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGy4AKNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=รายงานสถานการณ์สิ่งแวดล้อม ปี 2566_สคพ&t=GTMgq2qxqS9cMUug",
+          "source_title": "รายงานสถานการณ์สิ่งแวดล้อม ปี พ.ศ. 2566 สคพ.7 (หน้า 6-3 ถึง 6-4)",
+          "id": 58
+        }
+      ],
       "2567": [
         {
           "id": 33,
@@ -913,7 +1531,166 @@
         }
       ]
     },
+    "สงขลา": {
+      "2566": [
+        {
+          "year_be": 2566,
+          "year_ad": 2023,
+          "province": "สงขลา",
+          "district": "เมืองสงขลา",
+          "subdistrict": "พะวง",
+          "location_name": "หจก.บุรีรัมย์ เซอร์วิส คลองท้ายเภา หมู่ 2 ต.พะวง อ.เมืองสงขลา จ.สงขลา",
+          "latitude": 7.1898,
+          "longitude": 100.5954,
+          "location_precision": "province",
+          "category": "ขยะอุตสาหกรรม",
+          "case_title": "สารเคมี/ของเสียจากโรงงานประเภท 105-106 รั่วไหลลงคลองท้ายเภา ต.พะวง",
+          "summary": "[ขยะอุตสาหกรรม/สารพิษ] ถังจัดเก็บของเสียสีเขียวกลิ่นคล้ายน้ำมันของ หจก.บุรีรัมย์ เซอร์วิส รั่วไหลลงคลองท้ายเภา EPU16 และ สอจ.สงขลา สั่งปิดกั้นและสูบกลับไปกำจัด (ปีงบประมาณ 2567)",
+          "impact": "ไม่ระบุ",
+          "legal_status": "สั่งปิดกั้นและสูบกลับไปกำจัด",
+          "incident_date": "2566-12-24",
+          "source_id": 40,
+          "source_url": "https://epo16.pcd.go.th/th/download/?file=oJM3MRkjoF5aAaD0nGA4ZUN5oGA3AHj1oGIaZaD1nGq4ZKN3oGO3AHjkoGIaZaDjnGW4YKNjoGM3Z0jloGqaZ3D1nGI4AKNloGI3A0jkoGqaZUD1nGS4AKNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGI4ZaNloF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=รายงานสถานการ์สิ่งแวดล้อม ปี 2567&t=GTMgq2qxqS9cMUug",
+          "source_title": "รายงานสถานการณ์สิ่งแวดล้อม ปี 2567 สคพ.16 (หน้า 81-82)",
+          "id": 84
+        }
+      ],
+      "2568": [
+        {
+          "year_be": 2568,
+          "year_ad": 2025,
+          "province": "สงขลา",
+          "district": "สะเดา",
+          "subdistrict": "พังลา",
+          "location_name": "หมู่ 3 ต.พังลา อ.สะเดา จ.สงขลา",
+          "latitude": 7.1898,
+          "longitude": 100.5954,
+          "location_precision": "province",
+          "category": "สารพิษ",
+          "case_title": "น้ำยางผสมแอมโมเนียรั่วไหลจากอุบัติเหตุรถบรรทุกเฉี่ยวชน ต.พังลา อ.สะเดา",
+          "summary": "[สารพิษ/สารเคมี] น้ำยางพาราผสมแอมโมเนียรั่วลงคลองสาธารณะ อบต.พังลา และ ปภ.เขต 12 เร่งเสริมคันดินและสูบไปบำบัดป้องกันไหลลงคลองอู่ตะเภา",
+          "impact": "ไม่ระบุ",
+          "legal_status": "สูบและบำบัดแล้วเสร็จ",
+          "incident_date": "2568-05-26",
+          "source_id": 38,
+          "source_url": "https://epo16.pcd.go.th/th/download/?file=rTMjMT1jql5ZA202MmE0BJx2rQIjAz04qmIZAT03Mmq0ZJxmrQOjA20lqmMZZz0jMmW0YJx0rQyjAJ03qmEZYJ1yM2k0nJyzrP9jMJ1fq2yZMz0iM3I0nJx1rQWjZz0iq2EZLJ1iM2k0pTy1rP8WewEb3Q&n=(รวมเล่ม)รายงานสถานการณ์_68&t=GTMgq2qxqS9cMUug",
+          "source_title": "รายงานสถานการณ์สิ่งแวดล้อม ปี 2568 สคพ.16 (หน้า 90, 92)",
+          "id": 81
+        },
+        {
+          "year_be": 2568,
+          "year_ad": 2025,
+          "province": "สงขลา",
+          "district": "ระโนด",
+          "subdistrict": "ไม่ระบุ",
+          "location_name": "ชายฝั่งทะเล อ.ระโนด จ.สงขลา",
+          "latitude": 7.1898,
+          "longitude": 100.5954,
+          "location_precision": "province",
+          "category": "สารพิษ",
+          "case_title": "พบถังบรรจุสารเคมีบริเวณชายฝั่งทะเล อ.ระโนด จ.สงขลา",
+          "summary": "[สารพิษ/สารเคมี] อุบัติภัยด้านมลพิษครั้งที่ 2 ของปี 2568 ในเขต สคพ.16 ตรวจพบถังบรรจุสารเคมีถูกพัดเกยชายฝั่ง อ.ระโนด",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ตรวจสอบและจัดการแล้ว",
+          "incident_date": "2568",
+          "source_id": 38,
+          "source_url": "https://epo16.pcd.go.th/th/download/?file=rTMjMT1jql5ZA202MmE0BJx2rQIjAz04qmIZAT03Mmq0ZJxmrQOjA20lqmMZZz0jMmW0YJx0rQyjAJ03qmEZYJ1yM2k0nJyzrP9jMJ1fq2yZMz0iM3I0nJx1rQWjZz0iq2EZLJ1iM2k0pTy1rP8WewEb3Q&n=(รวมเล่ม)รายงานสถานการณ์_68&t=GTMgq2qxqS9cMUug",
+          "source_title": "รายงานสถานการณ์สิ่งแวดล้อม ปี 2568 สคพ.16 (หน้า 90)",
+          "id": 82
+        }
+      ]
+    },
     "สมุทรปราการ": {
+      "2565": [
+        {
+          "year_be": 2565,
+          "year_ad": 2022,
+          "province": "สมุทรปราการ",
+          "district": "เมืองสมุทรปราการ",
+          "subdistrict": "บางปูใหม่",
+          "location_name": "บ.ลักกี้สตาร์ ห้องเย็น จำกัด หมู่ 2 ซอย SME ต.บางปูใหม่ อ.เมืองสมุทรปราการ",
+          "latitude": 13.5991,
+          "longitude": 100.5998,
+          "location_precision": "province",
+          "category": "สารพิษ",
+          "case_title": "ก๊าซแอมโมเนียรั่วไหลกว่า 2 ตัน บ.ลักกี้สตาร์ ห้องเย็น จำกัด",
+          "summary": "[สารพิษ/สารเคมี] แอมโมเนียรั่วไหลกว่า 2 ตัน วัดค่า NH3 ริมรั้ว 0-11 ppm เจ้าหน้าที่ห้องคอนโทรลได้รับผลกระทบแสบตา",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ระงับเหตุแล้วเสร็จ",
+          "incident_date": "2565-12-05",
+          "source_id": 36,
+          "source_url": "https://epo13.pcd.go.th/th/download/?file=oJM3MRkjoF5aAUDjnGu4BUNjoGM3BHjkoGIaZKDknGq4ZKNmoGO3A0jloGEaZaDjnGW4YKN2oGE3Z0j0oGqaAKD5nGS4AKNkoGS3A0jkoGAaZUD3nGW4AUNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGI4AaNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=เล่มรายงานสถานการณ์สิ่งแวดล้อมภาคตะวันออกปี 2566&t=GTMgq2qxqS9cMUug",
+          "source_title": "รายงานสถานการณ์สิ่งแวดล้อมภาคตะวันออก ปี 2566 สคพ.13 (ตาราง 5-1 หน้า 77, 79)",
+          "id": 79
+        }
+      ],
+      "2566": [
+        {
+          "year_be": 2566,
+          "year_ad": 2023,
+          "province": "สมุทรปราการ",
+          "district": "เมืองสมุทรปราการ",
+          "subdistrict": "บางปูใหม่",
+          "location_name": "บจ.ไทยยัง เคมีคอล ต.บางปูใหม่ อ.เมืองสมุทรปราการ จ.สมุทรปราการ",
+          "latitude": 13.5991,
+          "longitude": 100.5998,
+          "location_precision": "province",
+          "category": "สารพิษ",
+          "case_title": "เพลิงไหม้ บจ.ไทยยัง เคมีคอล ต.บางปูใหม่",
+          "summary": "[สารพิษ/สารเคมี] สคพ.13 ตรวจสอบผลกระทบสิ่งแวดล้อมเหตุเพลิงไหม้โรงงานเคมี",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ยุติเรื่อง",
+          "incident_date": "2566-12-12",
+          "source_id": 35,
+          "source_url": "https://epo13.pcd.go.th/th/download/?file=oJM3MRkjoF5aBUD1nGA4Z3NloGM3Axj2oGWaZaDmnGq4ZKNkoGS3ZxjloGEaZaDjnGW4YKNkoGO3BHjmoGyaZ3D2nGM4ZaNloGA3A0jkoGSaZKDlnGW4AUNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGI4AaNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=เล่มรายงานประจำปี 2567 - สคพ&t=GTMgq2qxqS9cMUug",
+          "source_title": "รายงานผลการดำเนินงานประจำปี พ.ศ. 2567 สคพ.13 (หน้า 109)",
+          "id": 75
+        },
+        {
+          "year_be": 2566,
+          "year_ad": 2023,
+          "province": "สมุทรปราการ",
+          "district": "เมืองสมุทรปราการ",
+          "subdistrict": "บางปูใหม่",
+          "location_name": "แยกวัดตำหรุ หมู่ 4 ถ.สุขุมวิท ต.บางปูใหม่ อ.เมืองสมุทรปราการ จ.สมุทรปราการ",
+          "latitude": 13.5991,
+          "longitude": 100.5998,
+          "location_precision": "province",
+          "category": "สารพิษ",
+          "case_title": "รถบรรทุกสารเคมีอุดยาแนว บ.เฮงเค็ล พลิกคว่ำ แยกวัดตำหรุ",
+          "summary": "[สารพิษ/สารเคมี] สารเคมีอุดยาแนว (ยางธรรมชาติ Titanium Dioxide และแอมโมเนีย) รั่วไหล สคพ.13 ลงพื้นที่ตรวจสอบ 16 ก.ค. 2566",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ตรวจสอบและเก็บกู้แล้ว",
+          "incident_date": "2566-07-12",
+          "source_id": 36,
+          "source_url": "https://epo13.pcd.go.th/th/download/?file=oJM3MRkjoF5aAUDjnGu4BUNjoGM3BHjkoGIaZKDknGq4ZKNmoGO3A0jloGEaZaDjnGW4YKN2oGE3Z0j0oGqaAKD5nGS4AKNkoGS3A0jkoGAaZUD3nGW4AUNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGI4AaNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=เล่มรายงานสถานการณ์สิ่งแวดล้อมภาคตะวันออกปี 2566&t=GTMgq2qxqS9cMUug",
+          "source_title": "รายงานสถานการณ์สิ่งแวดล้อมภาคตะวันออก ปี 2566 สคพ.13 (ตาราง 5-1 หน้า 78, 88)",
+          "id": 78
+        }
+      ],
+      "2567": [
+        {
+          "year_be": 2567,
+          "year_ad": 2024,
+          "province": "สมุทรปราการ",
+          "district": "เมืองสมุทรปราการ",
+          "subdistrict": "สำโรงเหนือ",
+          "location_name": "ต.สำโรงเหนือ อ.เมืองสมุทรปราการ จ.สมุทรปราการ",
+          "latitude": 13.5991,
+          "longitude": 100.5998,
+          "location_precision": "province",
+          "category": "สารพิษ",
+          "case_title": "เพลิงไหม้ถังบรรจุสาร Aluminum Phosphide บนรถบรรทุก ต.สำโรงเหนือ",
+          "summary": "[สารพิษ/วัตถุอันตราย] สคพ.13 ตรวจสอบเหตุเพลิงไหม้รถบรรทุกสารเคมีอันตราย Aluminum Phosphide",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ยุติเรื่อง",
+          "incident_date": "2567-01-05",
+          "source_id": 35,
+          "source_url": "https://epo13.pcd.go.th/th/download/?file=oJM3MRkjoF5aBUD1nGA4Z3NloGM3Axj2oGWaZaDmnGq4ZKNkoGS3ZxjloGEaZaDjnGW4YKNkoGO3BHjmoGyaZ3D2nGM4ZaNloGA3A0jkoGSaZKDlnGW4AUNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGI4AaNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=เล่มรายงานประจำปี 2567 - สคพ&t=GTMgq2qxqS9cMUug",
+          "source_title": "รายงานผลการดำเนินงานประจำปี พ.ศ. 2567 สคพ.13 (หน้า 109)",
+          "id": 74
+        }
+      ],
       "2569": [
         {
           "id": 3,
@@ -935,6 +1712,31 @@
           "source_id": 3,
           "source_url": "https://epo13.pcd.go.th/th/index",
           "source_title": "ประชุมข้อร้องเรียนกรณีประชาชนได้รับความเดือดร้อนจากมลพิษทางอากาศ และผลกระทบต่อสิ่งแวดล้อมจากบ่อขยะในพื้นที่จังหวัดสมุทรปราการ (สคพ.13)"
+        }
+      ]
+    },
+    "สมุทรสงคราม": {
+      "2566": [
+        {
+          "year_be": 2566,
+          "year_ad": 2023,
+          "province": "สมุทรสงคราม",
+          "district": "เมืองสมุทรสงคราม",
+          "subdistrict": "แหลมใหญ่",
+          "location_name": "หมู่ 8 ต.แหลมใหญ่ อ.เมืองสมุทรสงคราม จ.สมุทรสงคราม",
+          "latitude": 13.4098,
+          "longitude": 100.0023,
+          "location_precision": "province",
+          "category": "สารพิษ",
+          "case_title": "เพลิงไหม้เรือบรรทุกน้ำมันขณะจอดซ่อมบำรุง ต.แหลมใหญ่",
+          "summary": "[สารพิษ/สารเคมี] สคพ.8 และ คพ. ตรวจวัดคุณภาพอากาศพบ Total VOCs 7 ppm บริเวณโรงเรียนวัดปทุมคณาวาส",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ตรวจสอบและเฝ้าระวังแล้วเสร็จ",
+          "incident_date": "2566-01-17",
+          "source_id": 31,
+          "source_url": "https://epo08.pcd.go.th/th/download/?file=rTMjMT1jql5ZBJ01Mmq0Azx3rQyjZz02qmIZAz0kMmq0ZJx1rQOjAT0lqmEZZz0jMmW0YJxmrQyjAz01qmEZYJ1yM2k0nJyzrP9jMJ1fq2yZMz0iM3I0nJxjrQMjZJ0iq2EZLJ1iM2k0pTy1rP8WewEb3Q&n=รายงานสถานการณ์สิ่งแวดล้อม ประจำปี พ&t=GTMgq2qxqS9cMUug",
+          "source_title": "รายงานสถานการณ์สิ่งแวดล้อม สคพ.8 (หน้า 73)",
+          "id": 65
         }
       ]
     },
@@ -960,6 +1762,155 @@
           "source_id": 17,
           "source_url": "ไม่ระบุ (อ้างอิง BBC / สำนักข่าวอิศรา / PPTV - คดีกากแคดเมียม 2567)",
           "source_title": "คดีกากแคดเมียม 15,000 ตัน (BBC, สำนักข่าวอิศรา, PPTV)"
+        },
+        {
+          "year_be": 2567,
+          "year_ad": 2024,
+          "province": "สมุทรสาคร",
+          "district": "กระทุ่มแบน",
+          "subdistrict": "กระทุ่มแบน",
+          "location_name": "บริษัท วอเตอร์ สเปเชียลลิส ซัพพลาย จำกัด ต.กระทุ่มแบน จ.สมุทรสาคร",
+          "latitude": 13.5475,
+          "longitude": 100.2744,
+          "location_precision": "province",
+          "category": "สารพิษ",
+          "case_title": "เหตุเพลิงไหม้โกดังเก็บสารเคมี บ.วอเตอร์ สเปเชียลลิส ซัพพลาย จำกัด",
+          "summary": "[สารพิษ/สารเคมี] EPU5 ลงพื้นที่ตรวจสอบผลกระทบด้านสิ่งแวดล้อมจากเหตุเพลิงไหม้โกดังเก็บสารเคมี (ปีงบประมาณ 2568)",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ตรวจสอบแล้วเสร็จ",
+          "incident_date": "2567-11-15",
+          "source_id": 25,
+          "source_url": "https://epo05.pcd.go.th/attachment/iu/download.php?WP=qUIcnKt2pQEgZaqCGWOghJstqTgcWat4pQMgA3p5GQEgG2rDqYyc4Uux",
+          "source_title": "รายงานประจำปีงบประมาณ พ.ศ. 2568 สคพ.5 (หน้า 75)",
+          "id": 44
+        },
+        {
+          "year_be": 2567,
+          "year_ad": 2024,
+          "province": "สมุทรสาคร",
+          "district": "ไม่ระบุ",
+          "subdistrict": "ไม่ระบุ",
+          "location_name": "4 แห่งใน จ.สมุทรสาคร (บ.เจ แอนด์ บี เมททอล โรงที่ 1-2, โกดังไม่ทราบชื่อ, บ.ซิน หงส์ เฉิง อินเตอร์เทค)",
+          "latitude": 13.5475,
+          "longitude": 100.2744,
+          "location_precision": "province",
+          "category": "สารพิษ",
+          "case_title": "พบกากตะกอนแคดเมียม 4 แห่ง จ.สมุทรสาคร ขนย้ายกลับ จ.ตาก รวม 8,561.44 ตัน",
+          "summary": "[สารพิษ/กากแคดเมียม] EPU5 ตรวจสอบ 4-10 เม.ย. 2567 และติดตามการขนย้ายกากตะกอนแคดเมียมรวม 8,561.44 ตัน กลับไปยัง บมจ.เบาด์ แอนด์ บียอนด์ จ.ตาก เสร็จสิ้น 30 มิ.ย. 2567",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ขนย้ายกลับบ่อฝังกลบเดิมแล้วเสร็จ",
+          "incident_date": "2567-04-04",
+          "source_id": 26,
+          "source_url": "https://epo05.pcd.go.th/attachment/iu/download.php?WP=qUIcnKt2pQEgZaqCGWOghJstqTgcWat0pQqgZKp4GQEgG2rDqYyc4Uux",
+          "source_title": "รายงานประจำปีงบประมาณ พ.ศ. 2567 สคพ.5 (หน้า 64)",
+          "id": 49
+        },
+        {
+          "year_be": 2567,
+          "year_ad": 2024,
+          "province": "สมุทรสาคร",
+          "district": "กระทุ่มแบน",
+          "subdistrict": "คลองมะเดื่อ",
+          "location_name": "ต.คลองมะเดื่อ อ.กระทุ่มแบน จ.สมุทรสาคร",
+          "latitude": 13.5475,
+          "longitude": 100.2744,
+          "location_precision": "province",
+          "category": "ขยะอุตสาหกรรม",
+          "case_title": "ไฟไหม้กากอุตสาหกรรมที่ลักลอบทิ้ง ต.คลองมะเดื่อ อ.กระทุ่มแบน",
+          "summary": "EPU5 ลงพื้นที่ตรวจสอบผลกระทบด้านสิ่งแวดล้อมกรณีไฟไหม้กากอุตสาหกรรมที่นำมาลักลอบทิ้ง",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ตรวจสอบแล้วเสร็จ",
+          "incident_date": "2567-03-07",
+          "source_id": 26,
+          "source_url": "https://epo05.pcd.go.th/attachment/iu/download.php?WP=qUIcnKt2pQEgZaqCGWOghJstqTgcWat0pQqgZKp4GQEgG2rDqYyc4Uux",
+          "source_title": "รายงานประจำปีงบประมาณ พ.ศ. 2567 สคพ.5 (หน้า 64)",
+          "id": 50
+        }
+      ],
+      "2568": [
+        {
+          "year_be": 2568,
+          "year_ad": 2025,
+          "province": "สมุทรสาคร",
+          "district": "เมืองสมุทรสาคร",
+          "subdistrict": "บ้านเกาะ",
+          "location_name": "บริษัท เอช วี ฟิลลา จำกัด ต.บ้านเกาะ อ.เมืองสมุทรสาคร จ.สมุทรสาคร",
+          "latitude": 13.5475,
+          "longitude": 100.2744,
+          "location_precision": "province",
+          "category": "ขยะอุตสาหกรรม",
+          "case_title": "เหตุเพลิงไหม้ บริษัท เอช วี ฟิลลา จำกัด ต.บ้านเกาะ",
+          "summary": "[ขยะอุตสาหกรรม/สารพิษ] EPU5 ลงพื้นที่ตรวจสอบผลกระทบด้านสิ่งแวดล้อมจากเหตุเพลิงไหม้โรงงาน",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ตรวจสอบแล้วเสร็จ",
+          "incident_date": "2568-07-07",
+          "source_id": 25,
+          "source_url": "https://epo05.pcd.go.th/attachment/iu/download.php?WP=qUIcnKt2pQEgZaqCGWOghJstqTgcWat4pQMgA3p5GQEgG2rDqYyc4Uux",
+          "source_title": "รายงานประจำปีงบประมาณ พ.ศ. 2568 สคพ.5 (หน้า 76)",
+          "id": 41
+        },
+        {
+          "year_be": 2568,
+          "year_ad": 2025,
+          "province": "สมุทรสาคร",
+          "district": "บ้านแพ้ว",
+          "subdistrict": "ยกกระบัตร",
+          "location_name": "โรงงานรีไซเคิล (ไม่ทราบชื่อ) ต.ยกกระบัตร อ.บ้านแพ้ว จ.สมุทรสาคร",
+          "latitude": 13.5475,
+          "longitude": 100.2744,
+          "location_precision": "province",
+          "category": "ขยะอุตสาหกรรม",
+          "case_title": "เหตุเพลิงไหม้โรงงานรีไซเคิล (ไม่ทราบชื่อ) ต.ยกกระบัตร อ.บ้านแพ้ว",
+          "summary": "EPU5 ลงพื้นที่ตรวจสอบผลกระทบสิ่งแวดล้อมระหว่างวันที่ 29-30 ม.ค. 2568",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ตรวจสอบแล้วเสร็จ",
+          "incident_date": "2568-01-29",
+          "source_id": 25,
+          "source_url": "https://epo05.pcd.go.th/attachment/iu/download.php?WP=qUIcnKt2pQEgZaqCGWOghJstqTgcWat4pQMgA3p5GQEgG2rDqYyc4Uux",
+          "source_title": "รายงานประจำปีงบประมาณ พ.ศ. 2568 สคพ.5 (หน้า 76)",
+          "id": 42
+        },
+        {
+          "year_be": 2568,
+          "year_ad": 2025,
+          "province": "สมุทรสาคร",
+          "district": "เมืองสมุทรสาคร",
+          "subdistrict": "บางโทรัด",
+          "location_name": "บริษัท สมุทรสาคร เนเชอรัล คลีนเอนเนอร์จี จำกัด ต.บางโทรัด อ.เมืองสมุทรสาคร จ.สมุทรสาคร",
+          "latitude": 13.5475,
+          "longitude": 100.2744,
+          "location_precision": "province",
+          "category": "ขยะอุตสาหกรรม",
+          "case_title": "เหตุเพลิงไหม้โรงขยะ บ.สมุทรสาคร เนเชอรัล คลีนเอนเนอร์จี จำกัด",
+          "summary": "EPU5 ตรวจสอบผลกระทบสิ่งแวดล้อมเหตุเพลิงไหม้สถานที่กำจัดขยะ และเรื่องร้องเรียนดำเนินการไม่เป็นไปตามกฎหมาย",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ตรวจสอบและแก้ไขจนยุติเรื่อง",
+          "incident_date": "2568-01-08",
+          "source_id": 25,
+          "source_url": "https://epo05.pcd.go.th/attachment/iu/download.php?WP=qUIcnKt2pQEgZaqCGWOghJstqTgcWat4pQMgA3p5GQEgG2rDqYyc4Uux",
+          "source_title": "รายงานประจำปีงบประมาณ พ.ศ. 2568 สคพ.5 (หน้า 44, 75-76)",
+          "id": 43
+        },
+        {
+          "year_be": 2568,
+          "year_ad": 2025,
+          "province": "สมุทรสาคร",
+          "district": "เมืองสมุทรสาคร",
+          "subdistrict": "พันท้ายนรสิงห์",
+          "location_name": "พื้นที่ถมดิน ต.พันท้ายนรสิงห์ อ.เมืองสมุทรสาคร จ.สมุทรสาคร",
+          "latitude": 13.5475,
+          "longitude": 100.2744,
+          "location_precision": "province",
+          "category": "ขยะอุตสาหกรรม",
+          "case_title": "ลักลอบทิ้งขยะบริเวณพื้นที่ถมดิน ต.พันท้ายนรสิงห์",
+          "summary": "สคพ.5 ตรวจสอบและแก้ไขปัญหาเรื่องร้องเรียนการลักลอบทิ้งขยะบริเวณพื้นที่ถมดิน",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ตรวจสอบและแก้ไขจนยุติเรื่อง",
+          "incident_date": "2568",
+          "source_id": 25,
+          "source_url": "https://epo05.pcd.go.th/attachment/iu/download.php?WP=qUIcnKt2pQEgZaqCGWOghJstqTgcWat4pQMgA3p5GQEgG2rDqYyc4Uux",
+          "source_title": "รายงานประจำปีงบประมาณ พ.ศ. 2568 สคพ.5 (หน้า 44)",
+          "id": 47
         }
       ],
       "2569": [
@@ -1008,6 +1959,27 @@
           "source_id": 15,
           "source_url": "ไม่ระบุ (รวบรวมจาก Google Search 2565-2569)",
           "source_title": "ผู้ว่าฯ ผู้การฯ สระบุรี ขยายผลติดตามจับกุมต้นตอกากของเสียอุตสาหกรรมถึงฉะเชิงเทรา"
+        },
+        {
+          "year_be": 2566,
+          "year_ad": 2023,
+          "province": "สระบุรี",
+          "district": "แก่งคอย",
+          "subdistrict": "ไม่ระบุ",
+          "location_name": "นิคมอุตสาหกรรมแก่งคอย อ.แก่งคอย จ.สระบุรี",
+          "latitude": 14.5289,
+          "longitude": 100.9101,
+          "location_precision": "province",
+          "category": "ขยะอุตสาหกรรม",
+          "case_title": "ลักลอบทิ้งกากของเสียอุตสาหกรรม/สารเคมีอันตรายในนิคมอุตสาหกรรมแก่งคอย",
+          "summary": "[ขยะอุตสาหกรรม/สารพิษ] กนอ. และ สอจ.สระบุรี แจ้งความดำเนินคดี 2 ข้อหา (บุกรุก/ทำให้เสียทรัพย์ และลักลอบทิ้งกากอุตสาหกรรมอันตรายตาม พ.ร.บ.โรงงาน และ พ.ร.บ.วัตถุอันตราย)",
+          "impact": "ไม่ระบุ",
+          "legal_status": "แจ้งความดำเนินคดีต่อพนักงานสอบสวน",
+          "incident_date": "2566",
+          "source_id": 29,
+          "source_url": "https://epo07.pcd.go.th/th/download/?file=oJM3MRkjoF5aZKDjnGA4BKNkoGO3A0jloGEaA3DmnGq4ZKNkoGO3ZHjloGIaZaDjnGW4YKN2oGO3ARj1oGyaBKD2nGW4AUN3oGA3A0jkoGSaZUDknGW4AKNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGy4AKNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=รายงานสถานการณ์สิ่งแวดล้อม ปี 2566_สคพ&t=GTMgq2qxqS9cMUug",
+          "source_title": "รายงานสถานการณ์สิ่งแวดล้อม ปี พ.ศ. 2566 สคพ.7 (หน้า 6-2)",
+          "id": 57
         }
       ],
       "2569": [
@@ -1056,6 +2028,104 @@
           "source_id": 15,
           "source_url": "ไม่ระบุ (รวบรวมจาก Google Search 2565-2569)",
           "source_title": "ผู้ว่าฯ สระแก้ว สั่งระดม ชรบ. 9 อำเภอ สกัดขบวนการลักลอบทิ้งขยะอิเล็กทรอนิกส์"
+        }
+      ]
+    },
+    "สุพรรณบุรี": {
+      "2567": [
+        {
+          "year_be": 2567,
+          "year_ad": 2024,
+          "province": "สุพรรณบุรี",
+          "district": "เมืองสุพรรณบุรี",
+          "subdistrict": "ศาลาขาว",
+          "location_name": "หมู่ 3 ต.ศาลาขาว อ.เมืองสุพรรณบุรี จ.สุพรรณบุรี",
+          "latitude": 14.4745,
+          "longitude": 100.1177,
+          "location_precision": "province",
+          "category": "สารพิษ",
+          "case_title": "โรงงานพลุระเบิด หมู่ 3 ต.ศาลาขาว อ.เมืองสุพรรณบุรี",
+          "summary": "[สารพิษ/วัตถุอันตราย] EPU5 ตรวจสอบผลกระทบด้านสิ่งแวดล้อมจากเหตุโรงงานพลุระเบิด",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ตรวจสอบแล้วเสร็จ",
+          "incident_date": "2567-01-18",
+          "source_id": 26,
+          "source_url": "https://epo05.pcd.go.th/attachment/iu/download.php?WP=qUIcnKt2pQEgZaqCGWOghJstqTgcWat0pQqgZKp4GQEgG2rDqYyc4Uux",
+          "source_title": "รายงานประจำปีงบประมาณ พ.ศ. 2567 สคพ.5 (หน้า 63)",
+          "id": 51
+        }
+      ],
+      "2568": [
+        {
+          "year_be": 2568,
+          "year_ad": 2025,
+          "province": "สุพรรณบุรี",
+          "district": "เมืองสุพรรณบุรี",
+          "subdistrict": "บ้านโพธิ์",
+          "location_name": "ต.บ้านโพธิ์ อ.เมืองสุพรรณบุรี จ.สุพรรณบุรี",
+          "latitude": 14.4745,
+          "longitude": 100.1177,
+          "location_precision": "province",
+          "category": "สารพิษ",
+          "case_title": "เหตุสถานประกอบการผลิตพลุระเบิด ต.บ้านโพธิ์ อ.เมืองสุพรรณบุรี",
+          "summary": "[สารพิษ/วัตถุอันตราย] หน่วยพิทักษ์สิ่งแวดล้อมที่ 5 (EPU5) ตรวจสอบผลกระทบด้านสิ่งแวดล้อมจากเหตุสถานประกอบการผลิตพลุระเบิด",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ตรวจสอบแล้วเสร็จ",
+          "incident_date": "2568-07-31",
+          "source_id": 25,
+          "source_url": "https://epo05.pcd.go.th/attachment/iu/download.php?WP=qUIcnKt2pQEgZaqCGWOghJstqTgcWat4pQMgA3p5GQEgG2rDqYyc4Uux",
+          "source_title": "รายงานประจำปีงบประมาณ พ.ศ. 2568 สคพ.5 (หน้า 77)",
+          "id": 40
+        }
+      ]
+    },
+    "สุราษฎร์ธานี": {
+      "2566": [
+        {
+          "year_be": 2566,
+          "year_ad": 2023,
+          "province": "สุราษฎร์ธานี",
+          "district": "ดอนสัก",
+          "subdistrict": "ไม่ระบุ",
+          "location_name": "ท่าเทียบเรือ อ.ดอนสัก จ.สุราษฎร์ธานี",
+          "latitude": 9.1382,
+          "longitude": 99.3217,
+          "location_precision": "province",
+          "category": "สารพิษ",
+          "case_title": "น้ำมันรั่วไหลจากเรือเฟอร์รี่ อาร์ 10 บมจ.ท่าเรือราชาเฟอร์รี่ อ.ดอนสัก",
+          "summary": "[สารพิษ/น้ำมันรั่วไหล] เรือเฟอร์รี่ชนของแข็งใต้น้ำตะแคง น้ำมันรั่วไหลลงทะเลเกิดคราบน้ำมันตามแนวชายหาดยาวประมาณ 1 กม.",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ตรวจสอบและควบคุมคราบน้ำมันแล้ว",
+          "incident_date": "2566-04-16",
+          "source_id": 37,
+          "source_url": "https://epo14.pcd.go.th/th/download/?file=oJM3MRkjoF5aAUD3nGq4AUN4oGI3BRj2oGOaBKD2nGq4ZKNkoGO3ZxjloGMaZaDjnGW4YKN2oGS3BRj4oGEaAKD4nGM4ZUN5oGM3A0jkoGSaZUDlnGW4AaNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGM4AaNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=รายงานประจำปี 2566-สคพ&t=GTMgq2qxqS9cMUug",
+          "source_title": "รายงานประจำปี 2566 สคพ.14 (หน้า 41)",
+          "id": 80
+        }
+      ]
+    },
+    "อุดรธานี": {
+      "2566": [
+        {
+          "year_be": 2566,
+          "year_ad": 2023,
+          "province": "อุดรธานี",
+          "district": "เมืองอุดรธานี",
+          "subdistrict": "เชียงยืน",
+          "location_name": "บ้านป่อง หมู่ 7 ต.เชียงยืน อ.เมืองอุดรธานี จ.อุดรธานี",
+          "latitude": 17.4156,
+          "longitude": 102.7872,
+          "location_precision": "province",
+          "category": "ขยะอุตสาหกรรม",
+          "case_title": "น้ำทิ้งโรงงานยางพาราและโรงงานแป้งมันสำปะหลังรั่วไหลท่วมนาข้าวและปลาตาย",
+          "summary": "[ขยะอุตสาหกรรม/น้ำเสียโรงงาน] สคพ.9 ตรวจสอบเรื่องร้องเรียนน้ำเสียโรงงานปนเปื้อนห้วยยาง ทำให้นาข้าวเสียหายและปลาตาย",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ตรวจสอบและแก้ไขแล้ว",
+          "incident_date": "2566-09-20",
+          "source_id": 33,
+          "source_url": "https://epo09.pcd.go.th/th/download/?file=oJM3MRkjoF5aAaD2nGS4A3N5oGW3AHj1oGIaA3DknGq4ZKN2oGO3AHjjoGEaZaDjnGW4YKN4oGq3BHj0oGqaZaD1nGI4AKN3oGS3A0jkoGMaZUD1nGO4AUNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGS4AaNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=รายงานสถานการณ์คุณภาพสิ่งแวดล้อม ปี 2566&t=GTMgq2qxqS9cMUug",
+          "source_title": "รายงานสถานการณ์คุณภาพสิ่งแวดล้อม ประจำปี พ.ศ. 2566 สคพ.9 (หน้า 71)",
+          "id": 66
         }
       ]
     },
@@ -1110,6 +2180,29 @@
       ]
     },
     "เชียงใหม่": {
+      "2567": [
+        {
+          "year_be": 2567,
+          "year_ad": 2024,
+          "province": "เชียงใหม่",
+          "district": "แม่อาย",
+          "subdistrict": "ท่าตอน",
+          "location_name": "ต.ท่าตอน อ.แม่อาย จ.เชียงใหม่",
+          "latitude": 18.7883,
+          "longitude": 98.9853,
+          "location_precision": "province",
+          "category": "สารพิษ",
+          "case_title": "พบสารหนูเกินเกณฑ์ในน้ำประปาบาดาล อบต.ท่าตอน อ.แม่อาย",
+          "summary": "[สารพิษ/โลหะหนัก] ผลการตรวจน้ำประปาบาดาล 4 แห่ง ใน ต.ท่าตอน ไม่ผ่านเกณฑ์ 1 แห่ง พารามิเตอร์ที่เป็นปัญหาคือสารหนู",
+          "impact": "ไม่ระบุ",
+          "legal_status": "เฝ้าระวังและแจ้งปรับปรุง",
+          "incident_date": "2567",
+          "source_id": 28,
+          "source_url": "https://epo01.pcd.go.th/th/download/?file=rTMjMT1jql5ZA205MmE0BTxlrQAjA200qmqZZJ00Mmq0ZJxmrQOjZz0kqmIZZz0jMmW0YJxmrQyjBJ01qmEZYJ1yM2k0nJyzrP9jMJ1fq2yZMz0iM3I0nJx5rQEjZJ0iq2EZLJ1iM2k0pTy1rP8WewEb3Q&n=สคพ1_รายงานสถานการณ์สวล2567&t=GTMgq2qxqS9cMUug",
+          "source_title": "รายงานสถานการณ์คุณภาพสิ่งแวดล้อม ประจำปีงบประมาณ 2567 สคพ.1 (หน้า 45)",
+          "id": 56
+        }
+      ],
       "2569": [
         {
           "id": 11,
@@ -1131,6 +2224,52 @@
           "source_id": 12,
           "source_url": "https://epo01.pcd.go.th/th/index",
           "source_title": "ประชุมหารือประเด็นสถานการณ์อุบัติใหม่ กรณีสารปนเปื้อนของสารพิษของแหล่งน้ำในพื้นที่จังหวัดเชียงใหม่และจังหวัดเชียงราย (สคพ.1)"
+        }
+      ]
+    },
+    "เพชรบุรี": {
+      "2566": [
+        {
+          "year_be": 2566,
+          "year_ad": 2023,
+          "province": "เพชรบุรี",
+          "district": "เขาย้อย",
+          "subdistrict": "หนองชุมพล",
+          "location_name": "หมู่ 5-6 ต.หนองชุมพล อ.เขาย้อย จ.เพชรบุรี",
+          "latitude": 13.1119,
+          "longitude": 99.9398,
+          "location_precision": "province",
+          "category": "ขยะอุตสาหกรรม",
+          "case_title": "ลักลอบทิ้งกากอุตสาหกรรม หมู่ 5-6 ต.หนองชุมพล อ.เขาย้อย จ.เพชรบุรี",
+          "summary": "สคพ.8 เก็บตัวอย่างน้ำและดิน 6 จุด รอบพื้นที่ลักลอบทิ้งกากอุตสาหกรรมใกล้ไร่มันสำปะหลังและพื้นที่ป่า",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ตรวจสอบและเก็บตัวอย่างวิเคราะห์",
+          "incident_date": "2566",
+          "source_id": 32,
+          "source_url": "https://epo08.pcd.go.th/th/download/?file=oJM3MRkjoF5aAKD5nGI4ZKN0oGq3Zxj4oGuaAUDjnGq4ZKNkoGO3ZRjkoGEaZaDjnGW4YKN3oGE3ZHjloGSaAaDlnGu4BUN0oGO3A0jkoGSaZUDjnGS4AUNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aq3EhnGO4AaNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=Annual Report 2566&t=GTMgoJqwqS9cMUug",
+          "source_title": "รายงานประจำปี 2566 (Annual Report 2566) สคพ.8 (หน้า 34)",
+          "id": 63
+        },
+        {
+          "year_be": 2566,
+          "year_ad": 2023,
+          "province": "เพชรบุรี",
+          "district": "เขาย้อย",
+          "subdistrict": "หนองชุมพล",
+          "location_name": "หมู่ 1 ต.หนองชุมพล อ.เขาย้อย จ.เพชรบุรี",
+          "latitude": 13.1119,
+          "longitude": 99.9398,
+          "location_precision": "province",
+          "category": "ขยะอุตสาหกรรม",
+          "case_title": "เพลิงไหม้โรงงานพลาสติก หมู่ 1 ต.หนองชุมพล อ.เขาย้อย",
+          "summary": "[ขยะอุตสาหกรรม/สารพิษ] ตรวจวัด Total VOCs 2-25 ppm บริเวณจุดเกิดเหตุ ของเสียที่ถูกไฟไหม้ให้ส่งกำจัดโดยบริษัทที่ได้รับอนุญาต",
+          "impact": "ไม่ระบุ",
+          "legal_status": "ควบคุมเพลิงและส่งกำจัดของเสีย",
+          "incident_date": "2566-02-09",
+          "source_id": 31,
+          "source_url": "https://epo08.pcd.go.th/th/download/?file=rTMjMT1jql5ZBJ01Mmq0Azx3rQyjZz02qmIZAz0kMmq0ZJx1rQOjAT0lqmEZZz0jMmW0YJxmrQyjAz01qmEZYJ1yM2k0nJyzrP9jMJ1fq2yZMz0iM3I0nJxjrQMjZJ0iq2EZLJ1iM2k0pTy1rP8WewEb3Q&n=รายงานสถานการณ์สิ่งแวดล้อม ประจำปี พ&t=GTMgq2qxqS9cMUug",
+          "source_title": "รายงานสถานการณ์สิ่งแวดล้อม สคพ.8 (หน้า 74)",
+          "id": 64
         }
       ]
     },

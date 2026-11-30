@@ -4,6 +4,7 @@
   const DATA_PATHS = {
     cases: "./data/cases_by_province_year.json",
     sources: "./data/sources.json",
+    regionalStats: "./data/regional_stats.json",
   };
 
   const CATEGORY_META = {
@@ -26,6 +27,7 @@
   const state = {
     cases: [],
     sources: [],
+    regionalStats: [],
     sourcesById: new Map(),
     yearsBe: [],
     categories: ["ขยะอุตสาหกรรม", "สารพิษ", "ขยะอิเล็กทรอนิกส์"],
@@ -78,6 +80,7 @@
     sortCases: document.getElementById("sort-cases"),
     resultsCount: document.getElementById("results-count"),
     casesList: document.getElementById("cases-list"),
+    regionalStatsGrid: document.getElementById("regional-stats-grid"),
     filterSources: document.getElementById("filter-sources"),
     sourcesCount: document.getElementById("sources-count"),
     sourcesList: document.getElementById("sources-list"),
@@ -98,8 +101,9 @@
 
   function safeUrl(url) {
     if (!url || typeof url !== "string") return "";
-    const match = url.trim().match(/^https?:\/\/[^\s]+/i);
-    return match ? match[0] : "";
+    const cleaned = url.trim().replace(/\s+\([^)]*\)\s*$/, "");
+    if (!/^https?:\/\//i.test(cleaned)) return "";
+    return cleaned.replace(/\s+/g, "%20");
   }
 
   function isHomepageOrIndexUrl(url) {
@@ -1135,6 +1139,70 @@
       .join("");
   }
 
+  function renderRegionalStats() {
+    if (!els.regionalStatsGrid) return;
+    if (!Array.isArray(state.regionalStats) || state.regionalStats.length === 0) {
+      els.regionalStatsGrid.innerHTML = `
+        <div class="empty-state" style="grid-column: 1 / -1;">
+          <strong>ยังไม่มีข้อมูลสถิติรายภาค</strong>
+          <p>เมื่อนำเข้าไฟล์ <code>data/regional_stats.json</code> ระบบจะแสดงสถิติจากรายงาน สคพ.1–16 ที่นี่</p>
+        </div>
+      `;
+      return;
+    }
+
+    const activeProv = state.filters.province;
+    const sorted = state.regionalStats.slice().sort((a, b) => {
+      const aMatch = activeProv && Array.isArray(a.provinces) && a.provinces.includes(activeProv) ? 1 : 0;
+      const bMatch = activeProv && Array.isArray(b.provinces) && b.provinces.includes(activeProv) ? 1 : 0;
+      return bMatch - aMatch;
+    });
+
+    els.regionalStatsGrid.innerHTML = sorted
+      .map((item) => {
+        const provs = Array.isArray(item.provinces) ? item.provinces : [];
+        const isHighlighted = activeProv && provs.includes(activeProv);
+        const pdfUrl = safeUrl(item.source_url);
+        const provButtons = provs
+          .map(
+            (p) =>
+              `<button type="button" class="regional-prov-btn${p === activeProv ? " active" : ""}" data-regional-prov="${esc(p)}">${esc(p)}</button>`
+          )
+          .join("");
+
+        return `
+          <article class="regional-card${isHighlighted ? " is-highlighted" : ""}">
+            <div class="regional-card-head">
+              <h3>${esc(item.epo || "สำนักงานสิ่งแวดล้อมฯ")}</h3>
+              <span class="badge badge-year">พ.ศ. ${esc(item.year_be || "—")}</span>
+            </div>
+            <div class="regional-provinces">${provButtons}</div>
+            <p class="regional-summary">${esc(item.summary || "")}</p>
+            <div class="regional-footer">
+              ${
+                pdfUrl
+                  ? `<a class="btn btn-secondary btn-sm" href="${esc(pdfUrl)}" target="_blank" rel="noopener noreferrer">เปิดรายงาน PDF ต้นฉบับ &nearr;</a>`
+                  : `<span class="muted-text">ไม่มีลิงก์รายงาน</span>`
+              }
+            </div>
+          </article>
+        `;
+      })
+      .join("");
+
+    els.regionalStatsGrid.querySelectorAll("[data-regional-prov]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const prov = btn.getAttribute("data-regional-prov") || "";
+        const hasOption = Array.from(els.filterProvince.options).some((opt) => opt.value === prov);
+        if (!hasOption) return;
+        state.filters.province = state.filters.province === prov ? "" : prov;
+        els.filterProvince.value = state.filters.province;
+        renderAll();
+        document.getElementById("cases").scrollIntoView({ behavior: "smooth" });
+      });
+    });
+  }
+
   function renderAll() {
     updateActiveScopeText();
     const filteredCases = getScopedCases({ ignoreYear: false });
@@ -1145,6 +1213,7 @@
     renderCategoryBreakdown(filteredCases);
     renderMap(filteredCases);
     renderCases(filteredCases);
+    renderRegionalStats();
   }
 
   function bindEvents() {
@@ -1234,14 +1303,16 @@
   async function init() {
     bindEvents();
     try {
-      const [casesPayload, sourcesPayload] = await Promise.all([
+      const [casesPayload, sourcesPayload, regionalPayload] = await Promise.all([
         fetchJson(DATA_PATHS.cases),
         fetchJson(DATA_PATHS.sources),
+        fetchJson(DATA_PATHS.regionalStats).catch(() => null),
       ]);
 
       state.sources = extractSourcesPayload(sourcesPayload);
       state.sourcesById = new Map(state.sources.map((s) => [s.id, s]));
       state.cases = extractCasesPayload(casesPayload);
+      state.regionalStats = Array.isArray(regionalPayload?.regional_stats) ? regionalPayload.regional_stats : [];
       state.yearsBe = Array.isArray(casesPayload?.years_be) ? casesPayload.years_be : [];
       if (Array.isArray(casesPayload?.categories) && casesPayload.categories.length > 0) {
         state.categories = casesPayload.categories;

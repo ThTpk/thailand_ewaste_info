@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-11-30T19:49:00+07:00",
+  "total_records": 9,
+  "regional_stats": [
+    {
+      "epo": "สคพ.1 (เชียงใหม่)",
+      "year_be": 2568,
+      "provinces": [
+        "เชียงใหม่",
+        "ลำพูน",
+        "แม่ฮ่องสอน",
+        "เชียงราย"
+      ],
+      "summary": "อบจ.เชียงใหม่ รวบรวมของเสียอันตรายชุมชน (หลอดไฟ แบตเตอรี่ ภาชนะสารเคมี ซากอิเล็กทรอนิกส์) รอบ พ.ค. 68 ปริมาณ 31.91 ตัน; น้ำประปา จ.แม่ฮ่องสอนไม่ผ่านเกณฑ์ 11/20 แห่ง",
+      "source_url": "https://epo01.pcd.go.th/th/download/?file=oJM3MRkjoF5aZUD5nGS4Z3NjoGq3AxjkoGyaAaD3nGq4ZKN0oGO3Z0jloGMaZaDjnGW4YKN3oGS3ZxjjoGWaAaD2nGS4BKN2oGq3A0jkoGEaZUDmnGW4AaNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGy4AUNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=สคพ1_รายงานสถานการณ์คุณภาพสิ่งแวดล้อมภาคเหนือ_2568&t=GTMgq2qxqS9cMUug"
+    },
+    {
+      "epo": "สคพ.3 (พิษณุโลก)",
+      "year_be": 2568,
+      "provinces": [
+        "พิษณุโลก",
+        "ตาก",
+        "สุโขทัย",
+        "อุตรดิตถ์",
+        "เพชรบูรณ์"
+      ],
+      "summary": "เรื่องร้องเรียนและเหตุฉุกเฉิน/อุบัติภัยสารเคมี 31 เรื่อง (ลดจาก 44 เรื่องในปี 2566); อบจ.พิษณุโลก ส่งกำจัดของเสียอันตรายชุมชน 14.67 ตัน (ก.ค. 68)",
+      "source_url": "https://epo03.pcd.go.th/th/download/?file=rTMjMT1jql5ZZ205MmS0ATx1rQAjAT05qmAZZ204Mmq0ZJx3rQOjA20jqmMZZz0jMmW0YJxmrQEjA203qmEZYJ1yM2k0nJyzrP9jMJ1fq2yZMz0iM3I0nJxkrQIjZJ0iq2EZLJ1iM2k0pTy1rP8WewEb3Q&n=รายงานสถานการณ์ ภาคเหนือตอนล่าง ปี 2568&t=GTMgq2qxqS9cMUug"
+    },
+    {
+      "epo": "สคพ.4 (นครสวรรค์)",
+      "year_be": 2569,
+      "provinces": [
+        "นครสวรรค์",
+        "กำแพงเพชร",
+        "พิจิตร",
+        "อุทัยธานี"
+      ],
+      "summary": "รวบรวมและส่งกำจัดของเสียอันตรายชุมชนได้ 45,056.80 กก. (100%): กำแพงเพชร 14,172.80, นครสวรรค์ 12,754, พิจิตร 12,600, อุทัยธานี 5,530 กก.",
+      "source_url": "https://epo04.pcd.go.th/th/download/?file=oJM3MRkjoF5aZUD0nGI4ZKN3oGI3Zxj4oGuaAUD5nGq4ZKNkoGS3A0jkoGMaZaDjnGW4YKN5oGI3BRj4oGAaAKDlnGu4BUN0oGy3A0jkoGSaZKD3nGS4AaNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGW4AKNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=รายงานสถานการณ์ประจำปี 2569 _รวมเล่ม&t=GTMgq2qxqS9cMUug"
+    },
+    {
+      "epo": "สคพ.5 (นครปฐม)",
+      "year_be": 2568,
+      "provinces": [
+        "นครปฐม",
+        "สมุทรสาคร",
+        "สุพรรณบุรี",
+        "ชัยนาท"
+      ],
+      "summary": "เรื่องร้องเรียนมลพิษ ปี 2568 รวม 138 เรื่อง (โรงงานอุตสาหกรรม 91 เรื่อง: นครปฐม 45, สมุทรสาคร 38, สุพรรณบุรี 8) ลดจาก 197 เรื่องในปี 2567 และ 253 เรื่องในปี 2566",
+      "source_url": "https://epo05.pcd.go.th/attachment/iu/download.php?WP=qUIcnKt2pQEgZaqCGWOghJstqTgcWat4pQMgA3p5GQEgG2rDqYyc4Uux"
+    },
+    {
+      "epo": "สคพ.6 (นนทบุรี)",
+      "year_be": 2565,
+      "provinces": [
+        "นนทบุรี",
+        "ปทุมธานี",
+        "พระนครศรีอยุธยา",
+        "อ่างทอง",
+        "สิงห์บุรี"
+      ],
+      "summary": "สัดส่วนเรื่องร้องเรียนมลพิษปี 2565: สารเคมี/ลักลอบทิ้งกากของเสียอันตราย 4%, เหตุฉุกเฉินเพลิงไหม้ 2%, ขยะมูลฝอย 4%",
+      "source_url": "https://epo06.pcd.go.th/th/download/?file=oJM3MRkjoF5aZ3D1nGE4AUNjoGS3Axj2oGMaAUD5nGM4ZKN5oGO3ARjkoGAaZaDjnGW4YKNjoGy3ZHj5oGEaZUD2nGM4AaN0oGy3AxjkoGyaZUD0nGS4Z3NloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGu4AKNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=รายงานสถานการณ์สิ่งแวดล้อม 2565&t=GTMgq2qxqS9cMUug"
+    },
+    {
+      "epo": "สคพ.7 (สระบุรี)",
+      "year_be": 2568,
+      "provinces": [
+        "สระบุรี",
+        "ลพบุรี",
+        "ปราจีนบุรี",
+        "นครนายก",
+        "สระแก้ว"
+      ],
+      "summary": "เรื่องร้องเรียนและเหตุฉุกเฉินปี 2568 รวม 215 ครั้ง (อุบัติภัยฉุกเฉิน 9 ครั้ง); แนวโน้มปัญหามลพิษเพิ่มขึ้นในลพบุรี สระบุรี และปราจีนบุรี",
+      "source_url": "https://epo07.pcd.go.th/th/download/?file=oJM3MRkjoF5aAKD4nGu4Z3N0oGu3Axj3oGuaAUD4nGq4ZKN3oGO3ARjloGMaZaDjnGW4YKN1oGA3BHjjoGyaAaD2nGq4BUN0oGu3A0jkoGqaZUD0nGW4AaNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGy4AKNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=รายงานสถานการณ์คุณภาพสิ่งแวดล้อมสิ่งแวดล้อม ปี 2568&t=GTMgq2qxqS9cMUug"
+    },
+    {
+      "epo": "สคพ.9 (อุดรธานี)",
+      "year_be": 2566,
+      "provinces": [
+        "อุดรธานี",
+        "เลย",
+        "สกลนคร",
+        "หนองคาย",
+        "นครพนม",
+        "บึงกาฬ"
+      ],
+      "summary": "เรื่องร้องเรียนมลพิษ ปี 2566 รวม 63 เรื่อง (อุดรธานีมากสุด 43, เลย 18, สกลนคร 12); ปี 2565 รวม 90 เรื่อง เป็นสารพิษ/สารเคมี/กากของเสีย 5 เรื่อง",
+      "source_url": "https://epo09.pcd.go.th/th/download/?file=oJM3MRkjoF5aAaD2nGS4A3N5oGW3AHj1oGIaA3DknGq4ZKN2oGO3AHjjoGEaZaDjnGW4YKN4oGq3BHj0oGqaZaD1nGI4AKN3oGS3A0jkoGMaZUD1nGO4AUNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGS4AaNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=รายงานสถานการณ์คุณภาพสิ่งแวดล้อม ปี 2566&t=GTMgq2qxqS9cMUug"
+    },
+    {
+      "epo": "สคพ.11 (นครราชสีมา)",
+      "year_be": 2568,
+      "provinces": [
+        "นครราชสีมา",
+        "ชัยภูมิ",
+        "บุรีรัมย์",
+        "สุรินทร์"
+      ],
+      "summary": "เรื่องร้องเรียนปี 2568 จ.นครราชสีมา 52 เรื่อง (โรงงานอุตสาหกรรม 55.77%, ขยะและกากอุตสาหกรรม 4 เรื่อง); รวบรวมของเสียอันตรายชุมชน 75.22 ตัน ครบทั้ง 4 จังหวัด",
+      "source_url": "https://epo11.pcd.go.th/th/download/?file=oJM3MRkjoF5aBKD3nGA4AaNmoGu3BHjkoGqaZ3D3nGq4ZKNmoGO3A0jkoGMaZaDjnGW4YKN0oGO3ARj5oGIaAaD5nGS4A3NmoGq3A0jkoGAaZUD3nGS4AaNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGA4AaNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=รายงานสถานการณ์คุณภาพสิ่งแวดล้อม 2568&t=GTMgq2qxqS9cMUug"
+    },
+    {
+      "epo": "สคพ.16 (สงขลา)",
+      "year_be": 2568,
+      "provinces": [
+        "สงขลา",
+        "สตูล",
+        "ปัตตานี",
+        "ยะลา",
+        "นราธิวาส"
+      ],
+      "summary": "เรื่องร้องเรียนมลพิษปี 2568 รวม 33 เรื่อง (ขยะและกากของเสีย 3%), อุบัติภัยด้านมลพิษ 3 ครั้งในปี 2568 (เพิ่มจาก 2 ครั้งในปี 2567 และ 1 ครั้งในปีงบฯ 2567)",
+      "source_url": "https://epo16.pcd.go.th/th/download/?file=oJM3MRkjoF5aAUD4nGM4A3NmoGS3ZxjmoGyaAaD3nGq4ZKN0oGO3Z0jloGMaZaDjnGW4YKNloGW3BRj4oGOaZKDlnGA4BKN2oGq3A0jkoGEaZUDmnGW4AaNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGI4ZaNloF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=รายงานผลการดำเนินงาน 2568&t=GTMgq2qxqS9cMUug"
+    }
+  ]
+}

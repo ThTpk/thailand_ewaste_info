@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-30T19:07:20+07:00",
-  "total_sources": 24,
+  "updated_at": "2026-11-30T19:49:00+07:00",
+  "total_sources": 46,
   "sources": [
     {
       "id": 1,
@@ -242,6 +242,226 @@
       "source_type": "เว็บไซต์หน่วยงานราชการ",
       "retrieved_at": "2026-11-30",
       "notes": "ข่าวประชาสัมพันธ์ กรอ. pr68-420 ตรวจค้นอายัดฝุ่นแดงกว่า 10,000 ตัน จ.ปทุมธานี"
+    },
+    {
+      "title": "รายงานประจำปีงบประมาณ พ.ศ. 2568 สคพ.5",
+      "organization": "สคพ.5 (นครปฐม)",
+      "url": "https://epo05.pcd.go.th/attachment/iu/download.php?WP=qUIcnKt2pQEgZaqCGWOghJstqTgcWat4pQMgA3p5GQEgG2rDqYyc4Uux",
+      "published_year": 2568,
+      "source_type": "รายงานประจำปี/รายงานสถานการณ์ (PDF ทางการ)",
+      "retrieved_at": "2026-11-30",
+      "notes": "สกัดข้อมูลโดยตรงจากไฟล์ PDF ทางการของ สคพ.5 (นครปฐม)",
+      "id": 25
+    },
+    {
+      "title": "รายงานประจำปีงบประมาณ พ.ศ. 2567 สคพ.5",
+      "organization": "สคพ.5 (นครปฐม)",
+      "url": "https://epo05.pcd.go.th/attachment/iu/download.php?WP=qUIcnKt2pQEgZaqCGWOghJstqTgcWat0pQqgZKp4GQEgG2rDqYyc4Uux",
+      "published_year": 2567,
+      "source_type": "รายงานประจำปี/รายงานสถานการณ์ (PDF ทางการ)",
+      "retrieved_at": "2026-11-30",
+      "notes": "สกัดข้อมูลโดยตรงจากไฟล์ PDF ทางการของ สคพ.5 (นครปฐม)",
+      "id": 26
+    },
+    {
+      "title": "รายงานประจำปีงบประมาณ พ.ศ. 2566 สคพ.5",
+      "organization": "สคพ.5 (นครปฐม)",
+      "url": "https://epo05.pcd.go.th/attachment/iu/download.php?WP=qUIcnKt2pQEgZaqCGWOghJstqTgcWat4pQIgBUp3GQEgG2rDqYyc4Uux",
+      "published_year": 2566,
+      "source_type": "รายงานประจำปี/รายงานสถานการณ์ (PDF ทางการ)",
+      "retrieved_at": "2026-11-30",
+      "notes": "สกัดข้อมูลโดยตรงจากไฟล์ PDF ทางการของ สคพ.5 (นครปฐม)",
+      "id": 27
+    },
+    {
+      "title": "รายงานสถานการณ์คุณภาพสิ่งแวดล้อม ประจำปีงบประมาณ 2567 สคพ.1",
+      "organization": "สคพ.1 (เชียงใหม่)",
+      "url": "https://epo01.pcd.go.th/th/download/?file=rTMjMT1jql5ZA205MmE0BTxlrQAjA200qmqZZJ00Mmq0ZJxmrQOjZz0kqmIZZz0jMmW0YJxmrQyjBJ01qmEZYJ1yM2k0nJyzrP9jMJ1fq2yZMz0iM3I0nJx5rQEjZJ0iq2EZLJ1iM2k0pTy1rP8WewEb3Q&n=สคพ1_รายงานสถานการณ์สวล2567&t=GTMgq2qxqS9cMUug",
+      "published_year": 2567,
+      "source_type": "รายงานประจำปี/รายงานสถานการณ์ (PDF ทางการ)",
+      "retrieved_at": "2026-11-30",
+      "notes": "สกัดข้อมูลโดยตรงจากไฟล์ PDF ทางการของ สคพ.1 (เชียงใหม่)",
+      "id": 28
+    },
+    {
+      "title": "รายงานสถานการณ์สิ่งแวดล้อม ปี พ.ศ. 2566 สคพ.7",
+      "organization": "สคพ.7 (สระบุรี)",
+      "url": "https://epo07.pcd.go.th/th/download/?file=oJM3MRkjoF5aZKDjnGA4BKNkoGO3A0jloGEaA3DmnGq4ZKNkoGO3ZHjloGIaZaDjnGW4YKN2oGO3ARj1oGyaBKD2nGW4AUN3oGA3A0jkoGSaZUDknGW4AKNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGy4AKNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=รายงานสถานการณ์สิ่งแวดล้อม ปี 2566_สคพ&t=GTMgq2qxqS9cMUug",
+      "published_year": 2566,
+      "source_type": "รายงานประจำปี/รายงานสถานการณ์ (PDF ทางการ)",
+      "retrieved_at": "2026-11-30",
+      "notes": "สกัดข้อมูลโดยตรงจากไฟล์ PDF ทางการของ สคพ.7 (สระบุรี)",
+      "id": 29
+    },
+    {
+      "title": "รายงานสถานการณ์คุณภาพสิ่งแวดล้อม ปี พ.ศ. 2565 สคพ.7",
+      "organization": "สคพ.7 (สระบุรี)",
+      "url": "https://epo07.pcd.go.th/th/download/?file=oJM3MRkjoF5aZaDmnGq4ZaN1oGq3BRjmoGWaAaD5nGM4ZKNjoGS3ZxjjoGAaZaDjnGW4YKN0oGy3BRjloGAaA3D4nGA4ZaN2oGy3AxjkoGOaZKDlnGO4Z3NloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGy4AKNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=รายงานสถานการณ์คุณภาพสิ่งแวดล้อม ปี2565&t=GTMgq2qxqS9cMUug",
+      "published_year": 2565,
+      "source_type": "รายงานประจำปี/รายงานสถานการณ์ (PDF ทางการ)",
+      "retrieved_at": "2026-11-30",
+      "notes": "สกัดข้อมูลโดยตรงจากไฟล์ PDF ทางการของ สคพ.7 (สระบุรี)",
+      "id": 30
+    },
+    {
+      "title": "รายงานสถานการณ์สิ่งแวดล้อม สคพ.8",
+      "organization": "สคพ.8 (ราชบุรี)",
+      "url": "https://epo08.pcd.go.th/th/download/?file=rTMjMT1jql5ZBJ01Mmq0Azx3rQyjZz02qmIZAz0kMmq0ZJx1rQOjAT0lqmEZZz0jMmW0YJxmrQyjAz01qmEZYJ1yM2k0nJyzrP9jMJ1fq2yZMz0iM3I0nJxjrQMjZJ0iq2EZLJ1iM2k0pTy1rP8WewEb3Q&n=รายงานสถานการณ์สิ่งแวดล้อม ประจำปี พ&t=GTMgq2qxqS9cMUug",
+      "published_year": 2566,
+      "source_type": "รายงานประจำปี/รายงานสถานการณ์ (PDF ทางการ)",
+      "retrieved_at": "2026-11-30",
+      "notes": "สกัดข้อมูลโดยตรงจากไฟล์ PDF ทางการของ สคพ.8 (ราชบุรี)",
+      "id": 31
+    },
+    {
+      "title": "รายงานประจำปี 2566 (Annual Report 2566) สคพ.8",
+      "organization": "สคพ.8 (ราชบุรี)",
+      "url": "https://epo08.pcd.go.th/th/download/?file=oJM3MRkjoF5aAKD5nGI4ZKN0oGq3Zxj4oGuaAUDjnGq4ZKNkoGO3ZRjkoGEaZaDjnGW4YKN3oGE3ZHjloGSaAaDlnGu4BUN0oGO3A0jkoGSaZUDjnGS4AUNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aq3EhnGO4AaNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=Annual Report 2566&t=GTMgoJqwqS9cMUug",
+      "published_year": 2566,
+      "source_type": "รายงานประจำปี/รายงานสถานการณ์ (PDF ทางการ)",
+      "retrieved_at": "2026-11-30",
+      "notes": "สกัดข้อมูลโดยตรงจากไฟล์ PDF ทางการของ สคพ.8 (ราชบุรี)",
+      "id": 32
+    },
+    {
+      "title": "รายงานสถานการณ์คุณภาพสิ่งแวดล้อม ประจำปี พ.ศ. 2566 สคพ.9",
+      "organization": "สคพ.9 (อุดรธานี)",
+      "url": "https://epo09.pcd.go.th/th/download/?file=oJM3MRkjoF5aAaD2nGS4A3N5oGW3AHj1oGIaA3DknGq4ZKN2oGO3AHjjoGEaZaDjnGW4YKN4oGq3BHj0oGqaZaD1nGI4AKN3oGS3A0jkoGMaZUD1nGO4AUNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGS4AaNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=รายงานสถานการณ์คุณภาพสิ่งแวดล้อม ปี 2566&t=GTMgq2qxqS9cMUug",
+      "published_year": 2566,
+      "source_type": "รายงานประจำปี/รายงานสถานการณ์ (PDF ทางการ)",
+      "retrieved_at": "2026-11-30",
+      "notes": "สกัดข้อมูลโดยตรงจากไฟล์ PDF ทางการของ สคพ.9 (อุดรธานี)",
+      "id": 33
+    },
+    {
+      "title": "ไทยรัฐออนไลน์ (เสริมข้อมูลเขต สคพ.10 เนื่องจากเว็บ สคพ.10 เชื่อมต่อไม่ได้ชั่วคราว)",
+      "organization": "ไทยรัฐออนไลน์ (เขต สคพ.10 ขอนแก่น)",
+      "url": "https://www.thairath.co.th/news/local/northeast/2932077",
+      "published_year": 2568,
+      "source_type": "สื่อมวลชน/ข่าวออนไลน์",
+      "retrieved_at": "2026-11-30",
+      "notes": "ข้อมูลข่าวเสริมพื้นที่เขต สคพ.10 (ขอนแก่น) เนื่องจากเว็บไซต์ สคพ.10 เชื่อมต่อไม่ได้ชั่วคราว",
+      "id": 34
+    },
+    {
+      "title": "รายงานผลการดำเนินงานประจำปี พ.ศ. 2567 สคพ.13",
+      "organization": "สคพ.13 (ชลบุรี)",
+      "url": "https://epo13.pcd.go.th/th/download/?file=oJM3MRkjoF5aBUD1nGA4Z3NloGM3Axj2oGWaZaDmnGq4ZKNkoGS3ZxjloGEaZaDjnGW4YKNkoGO3BHjmoGyaZ3D2nGM4ZaNloGA3A0jkoGSaZKDlnGW4AUNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGI4AaNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=เล่มรายงานประจำปี 2567 - สคพ&t=GTMgq2qxqS9cMUug",
+      "published_year": 2567,
+      "source_type": "รายงานประจำปี/รายงานสถานการณ์ (PDF ทางการ)",
+      "retrieved_at": "2026-11-30",
+      "notes": "สกัดข้อมูลโดยตรงจากไฟล์ PDF ทางการของ สคพ.13 (ชลบุรี)",
+      "id": 35
+    },
+    {
+      "title": "รายงานสถานการณ์สิ่งแวดล้อมภาคตะวันออก ปี 2566 สคพ.13 (ตาราง 5-1 หน้า 78)",
+      "organization": "สคพ.13 (ชลบุรี)",
+      "url": "https://epo13.pcd.go.th/th/download/?file=oJM3MRkjoF5aAUDjnGu4BUNjoGM3BHjkoGIaZKDknGq4ZKNmoGO3A0jloGEaZaDjnGW4YKN2oGE3Z0j0oGqaAKD5nGS4AKNkoGS3A0jkoGAaZUD3nGW4AUNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGI4AaNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=เล่มรายงานสถานการณ์สิ่งแวดล้อมภาคตะวันออกปี 2566&t=GTMgq2qxqS9cMUug",
+      "published_year": 2566,
+      "source_type": "รายงานประจำปี/รายงานสถานการณ์ (PDF ทางการ)",
+      "retrieved_at": "2026-11-30",
+      "notes": "สกัดข้อมูลโดยตรงจากไฟล์ PDF ทางการของ สคพ.13 (ชลบุรี)",
+      "id": 36
+    },
+    {
+      "title": "รายงานประจำปี 2566 สคพ.14",
+      "organization": "สคพ.14 (สุราษฎร์ธานี)",
+      "url": "https://epo14.pcd.go.th/th/download/?file=oJM3MRkjoF5aAUD3nGq4AUN4oGI3BRj2oGOaBKD2nGq4ZKNkoGO3ZxjloGMaZaDjnGW4YKN2oGS3BRj4oGEaAKD4nGM4ZUN5oGM3A0jkoGSaZUDlnGW4AaNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGM4AaNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=รายงานประจำปี 2566-สคพ&t=GTMgq2qxqS9cMUug",
+      "published_year": 2566,
+      "source_type": "รายงานประจำปี/รายงานสถานการณ์ (PDF ทางการ)",
+      "retrieved_at": "2026-11-30",
+      "notes": "สกัดข้อมูลโดยตรงจากไฟล์ PDF ทางการของ สคพ.14 (สุราษฎร์ธานี)",
+      "id": 37
+    },
+    {
+      "title": "รายงานสถานการณ์สิ่งแวดล้อม ปี 2568 สคพ.16",
+      "organization": "สคพ.16 (สงขลา)",
+      "url": "https://epo16.pcd.go.th/th/download/?file=rTMjMT1jql5ZA202MmE0BJx2rQIjAz04qmIZAT03Mmq0ZJxmrQOjA20lqmMZZz0jMmW0YJx0rQyjAJ03qmEZYJ1yM2k0nJyzrP9jMJ1fq2yZMz0iM3I0nJx1rQWjZz0iq2EZLJ1iM2k0pTy1rP8WewEb3Q&n=(รวมเล่ม)รายงานสถานการณ์_68&t=GTMgq2qxqS9cMUug",
+      "published_year": 2568,
+      "source_type": "รายงานประจำปี/รายงานสถานการณ์ (PDF ทางการ)",
+      "retrieved_at": "2026-11-30",
+      "notes": "สกัดข้อมูลโดยตรงจากไฟล์ PDF ทางการของ สคพ.16 (สงขลา)",
+      "id": 38
+    },
+    {
+      "title": "รายงานผลการดำเนินงาน ปี 2568 สคพ.16",
+      "organization": "สคพ.16 (สงขลา)",
+      "url": "https://epo16.pcd.go.th/th/download/?file=oJM3MRkjoF5aAUD4nGM4A3NmoGS3ZxjmoGyaAaD3nGq4ZKN0oGO3Z0jloGMaZaDjnGW4YKNloGW3BRj4oGOaZKDlnGA4BKN2oGq3A0jkoGEaZUDmnGW4AaNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGI4ZaNloF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=รายงานผลการดำเนินงาน 2568&t=GTMgq2qxqS9cMUug",
+      "published_year": 2567,
+      "source_type": "รายงานประจำปี/รายงานสถานการณ์ (PDF ทางการ)",
+      "retrieved_at": "2026-11-30",
+      "notes": "สกัดข้อมูลโดยตรงจากไฟล์ PDF ทางการของ สคพ.16 (สงขลา)",
+      "id": 39
+    },
+    {
+      "title": "รายงานสถานการณ์สิ่งแวดล้อม ปี 2567 สคพ.16",
+      "organization": "สคพ.16 (สงขลา)",
+      "url": "https://epo16.pcd.go.th/th/download/?file=oJM3MRkjoF5aAaD0nGA4ZUN5oGA3AHj1oGIaZaD1nGq4ZKN3oGO3AHjkoGIaZaDjnGW4YKNjoGM3Z0jloGqaZ3D1nGI4AKNloGI3A0jkoGqaZUD1nGS4AKNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGI4ZaNloF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=รายงานสถานการ์สิ่งแวดล้อม ปี 2567&t=GTMgq2qxqS9cMUug",
+      "published_year": 2566,
+      "source_type": "รายงานประจำปี/รายงานสถานการณ์ (PDF ทางการ)",
+      "retrieved_at": "2026-11-30",
+      "notes": "สกัดข้อมูลโดยตรงจากไฟล์ PDF ทางการของ สคพ.16 (สงขลา)",
+      "id": 40
+    },
+    {
+      "title": "รายงานสถานการณ์สิ่งแวดล้อมและสถิติของเสียอันตราย สคพ.1 (เชียงใหม่) ปี 2568",
+      "organization": "สคพ.1 (เชียงใหม่)",
+      "url": "https://epo01.pcd.go.th/th/download/?file=oJM3MRkjoF5aZUD5nGS4Z3NjoGq3AxjkoGyaAaD3nGq4ZKN0oGO3Z0jloGMaZaDjnGW4YKN3oGS3ZxjjoGWaAaD2nGS4BKN2oGq3A0jkoGEaZUDmnGW4AaNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGy4AUNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=สคพ1_รายงานสถานการณ์คุณภาพสิ่งแวดล้อมภาคเหนือ_2568&t=GTMgq2qxqS9cMUug",
+      "published_year": 2568,
+      "source_type": "รายงานประจำปี/รายงานสถานการณ์ (PDF ทางการ)",
+      "retrieved_at": "2026-11-30",
+      "notes": "สถิติของเสียอันตรายชุมชนและเรื่องร้องเรียนมลพิษ: อบจ.เชียงใหม่ รวบรวมของเสียอันตรายชุมชน (หลอดไฟ แบตเตอรี่ ภาชนะสารเคมี ซากอิเล็กทรอนิกส์) รอบ พ.ค. 68 ปริมาณ 31.91 ตัน; น้ำประปา จ.แม่ฮ่องสอนไม่ผ่านเกณฑ์ 11/20 แห่ง",
+      "id": 41
+    },
+    {
+      "title": "รายงานสถานการณ์สิ่งแวดล้อมและสถิติของเสียอันตราย สคพ.3 (พิษณุโลก) ปี 2568",
+      "organization": "สคพ.3 (พิษณุโลก)",
+      "url": "https://epo03.pcd.go.th/th/download/?file=rTMjMT1jql5ZZ205MmS0ATx1rQAjAT05qmAZZ204Mmq0ZJx3rQOjA20jqmMZZz0jMmW0YJxmrQEjA203qmEZYJ1yM2k0nJyzrP9jMJ1fq2yZMz0iM3I0nJxkrQIjZJ0iq2EZLJ1iM2k0pTy1rP8WewEb3Q&n=รายงานสถานการณ์ ภาคเหนือตอนล่าง ปี 2568&t=GTMgq2qxqS9cMUug",
+      "published_year": 2568,
+      "source_type": "รายงานประจำปี/รายงานสถานการณ์ (PDF ทางการ)",
+      "retrieved_at": "2026-11-30",
+      "notes": "สถิติของเสียอันตรายชุมชนและเรื่องร้องเรียนมลพิษ: เรื่องร้องเรียนและเหตุฉุกเฉิน/อุบัติภัยสารเคมี 31 เรื่อง (ลดจาก 44 เรื่องในปี 2566); อบจ.พิษณุโลก ส่งกำจัดของเสียอันตรายชุมชน 14.67 ตัน (ก.ค. 68)",
+      "id": 42
+    },
+    {
+      "title": "รายงานสถานการณ์สิ่งแวดล้อมและสถิติของเสียอันตราย สคพ.4 (นครสวรรค์) ปี 2569",
+      "organization": "สคพ.4 (นครสวรรค์)",
+      "url": "https://epo04.pcd.go.th/th/download/?file=oJM3MRkjoF5aZUD0nGI4ZKN3oGI3Zxj4oGuaAUD5nGq4ZKNkoGS3A0jkoGMaZaDjnGW4YKN5oGI3BRj4oGAaAKDlnGu4BUN0oGy3A0jkoGSaZKD3nGS4AaNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGW4AKNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=รายงานสถานการณ์ประจำปี 2569 _รวมเล่ม&t=GTMgq2qxqS9cMUug",
+      "published_year": 2569,
+      "source_type": "รายงานประจำปี/รายงานสถานการณ์ (PDF ทางการ)",
+      "retrieved_at": "2026-11-30",
+      "notes": "สถิติของเสียอันตรายชุมชนและเรื่องร้องเรียนมลพิษ: รวบรวมและส่งกำจัดของเสียอันตรายชุมชนได้ 45,056.80 กก. (100%): กำแพงเพชร 14,172.80, นครสวรรค์ 12,754, พิจิตร 12,600, อุทัยธานี 5,530 กก.",
+      "id": 43
+    },
+    {
+      "title": "รายงานสถานการณ์สิ่งแวดล้อมและสถิติของเสียอันตราย สคพ.6 (นนทบุรี) ปี 2565",
+      "organization": "สคพ.6 (นนทบุรี)",
+      "url": "https://epo06.pcd.go.th/th/download/?file=oJM3MRkjoF5aZ3D1nGE4AUNjoGS3Axj2oGMaAUD5nGM4ZKN5oGO3ARjkoGAaZaDjnGW4YKNjoGy3ZHj5oGEaZUD2nGM4AaN0oGy3AxjkoGyaZUD0nGS4Z3NloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGu4AKNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=รายงานสถานการณ์สิ่งแวดล้อม 2565&t=GTMgq2qxqS9cMUug",
+      "published_year": 2565,
+      "source_type": "รายงานประจำปี/รายงานสถานการณ์ (PDF ทางการ)",
+      "retrieved_at": "2026-11-30",
+      "notes": "สถิติของเสียอันตรายชุมชนและเรื่องร้องเรียนมลพิษ: สัดส่วนเรื่องร้องเรียนมลพิษปี 2565: สารเคมี/ลักลอบทิ้งกากของเสียอันตราย 4%, เหตุฉุกเฉินเพลิงไหม้ 2%, ขยะมูลฝอย 4%",
+      "id": 44
+    },
+    {
+      "title": "รายงานสถานการณ์สิ่งแวดล้อมและสถิติของเสียอันตราย สคพ.7 (สระบุรี) ปี 2568",
+      "organization": "สคพ.7 (สระบุรี)",
+      "url": "https://epo07.pcd.go.th/th/download/?file=oJM3MRkjoF5aAKD4nGu4Z3N0oGu3Axj3oGuaAUD4nGq4ZKN3oGO3ARjloGMaZaDjnGW4YKN1oGA3BHjjoGyaAaD2nGq4BUN0oGu3A0jkoGqaZUD0nGW4AaNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGy4AKNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=รายงานสถานการณ์คุณภาพสิ่งแวดล้อมสิ่งแวดล้อม ปี 2568&t=GTMgq2qxqS9cMUug",
+      "published_year": 2568,
+      "source_type": "รายงานประจำปี/รายงานสถานการณ์ (PDF ทางการ)",
+      "retrieved_at": "2026-11-30",
+      "notes": "สถิติของเสียอันตรายชุมชนและเรื่องร้องเรียนมลพิษ: เรื่องร้องเรียนและเหตุฉุกเฉินปี 2568 รวม 215 ครั้ง (อุบัติภัยฉุกเฉิน 9 ครั้ง); แนวโน้มปัญหามลพิษเพิ่มขึ้นในลพบุรี สระบุรี และปราจีนบุรี",
+      "id": 45
+    },
+    {
+      "title": "รายงานสถานการณ์สิ่งแวดล้อมและสถิติของเสียอันตราย สคพ.11 (นครราชสีมา) ปี 2568",
+      "organization": "สคพ.11 (นครราชสีมา)",
+      "url": "https://epo11.pcd.go.th/th/download/?file=oJM3MRkjoF5aBKD3nGA4AaNmoGu3BHjkoGqaZ3D3nGq4ZKNmoGO3A0jkoGMaZaDjnGW4YKN0oGO3ARj5oGIaAaD5nGS4A3NmoGq3A0jkoGAaZUD3nGS4AaNloGO3ZxjgoJIaoUEcnJM4Y3OyoJk3nHkzoF9aqKEcnGA4AaNkoF93MRkuoJ9aoUEjnKI4YjWewEb3QWewEb3Q&n=รายงานสถานการณ์คุณภาพสิ่งแวดล้อม 2568&t=GTMgq2qxqS9cMUug",
+      "published_year": 2568,
+      "source_type": "รายงานประจำปี/รายงานสถานการณ์ (PDF ทางการ)",
+      "retrieved_at": "2026-11-30",
+      "notes": "สถิติของเสียอันตรายชุมชนและเรื่องร้องเรียนมลพิษ: เรื่องร้องเรียนปี 2568 จ.นครราชสีมา 52 เรื่อง (โรงงานอุตสาหกรรม 55.77%, ขยะและกากอุตสาหกรรม 4 เรื่อง); รวบรวมของเสียอันตรายชุมชน 75.22 ตัน ครบทั้ง 4 จังหวัด",
+      "id": 46
     }
   ]
 }
