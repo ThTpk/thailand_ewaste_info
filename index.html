@@ -54,17 +54,28 @@
     <section class="global-filter-panel" aria-label="ค้นหาและกรองข้อมูลแดชบอร์ด">
       <div class="filter-head">
         <div>
-          <h2 class="filter-title">ค้นหาและกรองข้อมูล</h2>
+          <h2 class="filter-title">กรองข้อมูลรายจังหวัด ปี พ.ศ. และประเภทปัญหา</h2>
           <p class="filter-subtitle" id="active-scope-text">กำลังแสดง: ภาพรวมทั้งประเทศ • ทุกปี • ทุกประเภทปัญหา</p>
         </div>
-        <button type="button" id="btn-reset-filters" class="btn btn-secondary">ล้างตัวกรองทั้งหมด</button>
+        <button type="button" id="btn-reset-filters" class="btn btn-secondary">แสดงทุกจังหวัด / ล้างตัวกรอง</button>
       </div>
       <div class="filter-grid">
-        <div class="filter-group">
-          <label for="filter-province">จังหวัด</label>
+        <div class="filter-group filter-group-province">
+          <label for="filter-province">เลือกจังหวัด (มีจำนวนเคสต่อท้าย)</label>
           <select id="filter-province">
             <option value="">ทุกจังหวัด (ทั้งประเทศ)</option>
           </select>
+        </div>
+        <div class="filter-group">
+          <label for="filter-province-search">พิมพ์ค้นหาชื่อจังหวัด</label>
+          <input
+            type="search"
+            id="filter-province-search"
+            list="province-datalist"
+            placeholder="พิมพ์ชื่อจังหวัด เช่น ชลบุรี, ระยอง..."
+            autocomplete="off"
+          >
+          <datalist id="province-datalist"></datalist>
         </div>
         <div class="filter-group">
           <label for="filter-year">ปี พ.ศ.</label>
@@ -79,9 +90,17 @@
           </select>
         </div>
         <div class="filter-group filter-search">
-          <label for="filter-search">ค้นหาคำสำคัญ</label>
-          <input type="search" id="filter-search" placeholder="ชื่อเคส, ตำบล/อำเภอ, โรงงาน, สารพิษ, สถานะคดี...">
+          <label for="filter-search">ค้นหาคำสำคัญในเคส</label>
+          <input type="search" id="filter-search" placeholder="ชื่อเคส, ตำบล/อำเภอ, โรงงาน, สารพิษ...">
         </div>
+      </div>
+
+      <div class="province-chips-bar" aria-label="เลือกจังหวัดแบบด่วน">
+        <div class="province-chips-head">
+          <span class="chips-label">เลือกจังหวัดด่วน:</span>
+          <button type="button" id="btn-toggle-all-provinces" class="btn-link" hidden>ดูครบทุกจังหวัด</button>
+        </div>
+        <div id="province-quick-chips" class="province-chips-list"></div>
       </div>
     </section>
 

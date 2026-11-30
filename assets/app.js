@@ -36,12 +36,15 @@
     status: "loading",
     filters: {
       province: "",
+      provinceQuery: "",
       year: "",
       category: "",
       search: "",
       sort: "year_desc",
       sourceSearch: "",
     },
+    showAllProvinceChips: false,
+    provinceStats: [],
     chart: null,
     map: null,
     markerLayer: null,
@@ -54,6 +57,10 @@
     statusUpdated: document.getElementById("status-updated"),
     activeScopeText: document.getElementById("active-scope-text"),
     filterProvince: document.getElementById("filter-province"),
+    filterProvinceSearch: document.getElementById("filter-province-search"),
+    provinceDatalist: document.getElementById("province-datalist"),
+    provinceQuickChips: document.getElementById("province-quick-chips"),
+    btnToggleAllProvinces: document.getElementById("btn-toggle-all-provinces"),
     filterYear: document.getElementById("filter-year"),
     filterCategory: document.getElementById("filter-category"),
     filterSearch: document.getElementById("filter-search"),
@@ -771,6 +778,123 @@
     }
   }
 
+  function syncUrlWithFilters() {
+    if (!window.history || typeof window.history.replaceState !== "function") return;
+    const params = new URLSearchParams(window.location.search);
+    if (state.filters.province) params.set("province", state.filters.province);
+    else params.delete("province");
+    if (state.filters.year) params.set("year", state.filters.year);
+    else params.delete("year");
+    if (state.filters.category) params.set("category", state.filters.category);
+    else params.delete("category");
+
+    const qs = params.toString();
+    const hash = location.hash && location.hash.startsWith("#case-") ? location.hash : "";
+    const nextUrl = `${location.pathname}${qs ? `?${qs}` : ""}${hash}`;
+    window.history.replaceState(null, "", nextUrl);
+  }
+
+  function applyFiltersFromUrl() {
+    const params = new URLSearchParams(window.location.search);
+    let prov = params.get("province") || "";
+    if (!prov && location.hash.startsWith("#province=")) {
+      prov = decodeURIComponent(location.hash.slice("#province=".length));
+    }
+    const year = params.get("year") || "";
+    const category = params.get("category") || "";
+
+    if (prov && state.provinceStats.some((p) => p.name === prov)) {
+      state.filters.province = prov;
+      els.filterProvince.value = prov;
+      if (els.filterProvinceSearch) els.filterProvinceSearch.value = prov;
+    }
+    if (year && Array.from(els.filterYear.options).some((o) => o.value === year)) {
+      state.filters.year = year;
+      els.filterYear.value = year;
+    }
+    if (category && Array.from(els.filterCategory.options).some((o) => o.value === category)) {
+      state.filters.category = category;
+      els.filterCategory.value = category;
+    }
+  }
+
+  function setProvinceFilter(provinceName) {
+    state.filters.province = provinceName || "";
+    els.filterProvince.value = state.filters.province;
+    if (els.filterProvinceSearch) {
+      els.filterProvinceSearch.value = state.filters.province;
+      state.filters.provinceQuery = "";
+    }
+    syncUrlWithFilters();
+    renderAll();
+  }
+
+  function renderProvinceQuickChips() {
+    if (!els.provinceQuickChips) return;
+    if (state.provinceStats.length === 0) {
+      els.provinceQuickChips.innerHTML = `<span class="muted-text">ยังไม่มีรายชื่อจังหวัด</span>`;
+      if (els.btnToggleAllProvinces) els.btnToggleAllProvinces.hidden = true;
+      return;
+    }
+
+    const q = (state.filters.provinceQuery || "").trim().toLowerCase();
+    const matching = q
+      ? state.provinceStats.filter((p) => p.name.toLowerCase().includes(q))
+      : state.provinceStats;
+
+    const MAX_DEFAULT = 10;
+    const isExpanded = state.showAllProvinceChips || Boolean(q);
+    const visible = isExpanded ? matching : matching.slice(0, MAX_DEFAULT);
+
+    // Ensure currently selected province chip is always visible even when collapsed
+    if (
+      state.filters.province &&
+      !visible.some((p) => p.name === state.filters.province)
+    ) {
+      const selectedObj = state.provinceStats.find((p) => p.name === state.filters.province);
+      if (selectedObj) visible.unshift(selectedObj);
+    }
+
+    const allChip = `
+      <button type="button" class="province-chip${state.filters.province === "" ? " active" : ""}" data-quick-province="">
+        แสดงทุกจังหวัด <span class="province-chip-count">(${state.cases.length.toLocaleString("th-TH")})</span>
+      </button>
+    `;
+
+    const chipsHtml =
+      visible.length > 0
+        ? visible
+            .map(
+              (p) => `
+                <button type="button" class="province-chip${state.filters.province === p.name ? " active" : ""}" data-quick-province="${esc(p.name)}">
+                  ${esc(p.name)} <span class="province-chip-count">(${p.count.toLocaleString("th-TH")})</span>
+                </button>
+              `
+            )
+            .join("")
+        : `<span class="muted-text">ไม่พบจังหวัดที่ตรงกับ "${esc(state.filters.provinceQuery)}"</span>`;
+
+    els.provinceQuickChips.innerHTML = allChip + chipsHtml;
+
+    if (els.btnToggleAllProvinces) {
+      if (!q && matching.length > MAX_DEFAULT) {
+        els.btnToggleAllProvinces.hidden = false;
+        els.btnToggleAllProvinces.textContent = state.showAllProvinceChips
+          ? "ย่อรายชื่อจังหวัด"
+          : `ดูครบทั้ง ${matching.length} จังหวัด`;
+      } else {
+        els.btnToggleAllProvinces.hidden = true;
+      }
+    }
+
+    els.provinceQuickChips.querySelectorAll("[data-quick-province]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const prov = btn.getAttribute("data-quick-province") || "";
+        setProvinceFilter(prov);
+      });
+    });
+  }
+
   function renderProvinceYearMatrix() {
     if (state.cases.length === 0) {
       els.provinceMatrixContainer.innerHTML = `
@@ -783,9 +907,12 @@
     }
 
     const years = getYearsList(state.cases);
+    const matrixSourceCases = state.filters.province
+      ? state.cases.filter((c) => c.province === state.filters.province)
+      : state.cases;
     const provinceMap = new Map();
 
-    for (const c of state.cases) {
+    for (const c of matrixSourceCases) {
       if (!provinceMap.has(c.province)) {
         provinceMap.set(c.province, { total: 0, byYear: new Map(), cases: [] });
       }
@@ -838,7 +965,15 @@
       })
       .join("");
 
+    const filterBanner = state.filters.province
+      ? `<div class="matrix-filter-banner">
+          <span>กำลังแสดงตารางเฉพาะจังหวัด<strong>${esc(state.filters.province)}</strong></span>
+          <button type="button" class="btn btn-secondary btn-sm" id="btn-matrix-show-all">แสดงทุกจังหวัดในตาราง</button>
+        </div>`
+      : "";
+
     els.provinceMatrixContainer.innerHTML = `
+      ${filterBanner}
       <table class="matrix-table">
         <thead>
           <tr>
@@ -854,6 +989,11 @@
       </table>
     `;
 
+    const showAllBtn = document.getElementById("btn-matrix-show-all");
+    if (showAllBtn) {
+      showAllBtn.addEventListener("click", () => setProvinceFilter(""));
+    }
+
     els.provinceMatrixContainer.querySelectorAll("[data-prov]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const prov = btn.getAttribute("data-prov") || "";
@@ -861,7 +1001,9 @@
         state.filters.province = prov;
         state.filters.year = year;
         els.filterProvince.value = prov;
+        if (els.filterProvinceSearch) els.filterProvinceSearch.value = prov;
         els.filterYear.value = year;
+        syncUrlWithFilters();
         renderAll();
         document.getElementById("cases").scrollIntoView({ behavior: "smooth" });
       });
@@ -869,17 +1011,51 @@
   }
 
   function populateFilterOptions() {
-    const provinces = Array.from(new Set(state.cases.map((c) => c.province).filter(Boolean))).sort((a, b) =>
-      a.localeCompare(b, "th")
-    );
+    const provCountMap = new Map();
+    for (const c of state.cases) {
+      if (!c.province) continue;
+      provCountMap.set(c.province, (provCountMap.get(c.province) || 0) + 1);
+    }
+
+    // Sort by case count descending (with "ไม่ระบุ" at end) for quick chips
+    state.provinceStats = Array.from(provCountMap.entries())
+      .map(([name, count]) => ({ name, count }))
+      .sort((a, b) => {
+        const aUnk = a.name === "ไม่ระบุ" || a.name === "ไม่ระบุจังหวัด" ? 1 : 0;
+        const bUnk = b.name === "ไม่ระบุ" || b.name === "ไม่ระบุจังหวัด" ? 1 : 0;
+        if (aUnk !== bUnk) return aUnk - bUnk;
+        if (b.count !== a.count) return b.count - a.count;
+        return a.name.localeCompare(b.name, "th");
+      });
+
+    // Sort Thai alphabetical for dropdown (with "ไม่ระบุ" at end)
+    const dropdownProvs = state.provinceStats.slice().sort((a, b) => {
+      const aUnk = a.name === "ไม่ระบุ" || a.name === "ไม่ระบุจังหวัด" ? 1 : 0;
+      const bUnk = b.name === "ไม่ระบุ" || b.name === "ไม่ระบุจังหวัด" ? 1 : 0;
+      if (aUnk !== bUnk) return aUnk - bUnk;
+      return a.name.localeCompare(b.name, "th");
+    });
+
+    const namedProvCount = state.provinceStats.filter(
+      (p) => p.name !== "ไม่ระบุ" && p.name !== "ไม่ระบุจังหวัด"
+    ).length;
+
     const years = getYearsList(state.cases).slice().reverse();
     const categories = Array.from(
       new Set([...state.categories, ...state.cases.map((c) => c.category).filter(Boolean)])
     );
 
     els.filterProvince.innerHTML =
-      `<option value="">ทุกจังหวัด (${provinces.length})</option>` +
-      provinces.map((p) => `<option value="${esc(p)}">${esc(p)}</option>`).join("");
+      `<option value="">ทุกจังหวัด (${namedProvCount} จังหวัด • ${state.cases.length} เคส)</option>` +
+      dropdownProvs
+        .map((p) => `<option value="${esc(p.name)}">${esc(p.name)} (${p.count} เคส)</option>`)
+        .join("");
+
+    if (els.provinceDatalist) {
+      els.provinceDatalist.innerHTML = dropdownProvs
+        .map((p) => `<option value="${esc(p.name)}">${esc(p.name)} (${p.count} เคส)</option>`)
+        .join("");
+    }
 
     els.filterYear.innerHTML =
       `<option value="">ทุกปี (${years.length})</option>` +
@@ -1193,11 +1369,9 @@
     els.regionalStatsGrid.querySelectorAll("[data-regional-prov]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const prov = btn.getAttribute("data-regional-prov") || "";
-        const hasOption = Array.from(els.filterProvince.options).some((opt) => opt.value === prov);
+        const hasOption = state.provinceStats.some((p) => p.name === prov);
         if (!hasOption) return;
-        state.filters.province = state.filters.province === prov ? "" : prov;
-        els.filterProvince.value = state.filters.province;
-        renderAll();
+        setProvinceFilter(state.filters.province === prov ? "" : prov);
         document.getElementById("cases").scrollIntoView({ behavior: "smooth" });
       });
     });
@@ -1205,6 +1379,7 @@
 
   function renderAll() {
     updateActiveScopeText();
+    renderProvinceQuickChips();
     const filteredCases = getScopedCases({ ignoreYear: false });
     const trendCases = getScopedCases({ ignoreYear: true });
 
@@ -1212,21 +1387,54 @@
     renderTrendChart(trendCases);
     renderCategoryBreakdown(filteredCases);
     renderMap(filteredCases);
+    renderProvinceYearMatrix();
     renderCases(filteredCases);
     renderRegionalStats();
   }
 
   function bindEvents() {
     els.filterProvince.addEventListener("change", (e) => {
-      state.filters.province = e.target.value;
-      renderAll();
+      setProvinceFilter(e.target.value);
     });
+    if (els.filterProvinceSearch) {
+      els.filterProvinceSearch.addEventListener("input", (e) => {
+        const val = e.target.value.trim();
+        state.filters.provinceQuery = val;
+        const exact = state.provinceStats.find((p) => p.name === val);
+        if (exact) {
+          setProvinceFilter(exact.name);
+        } else if (val === "" && state.filters.province) {
+          setProvinceFilter("");
+        } else {
+          renderProvinceQuickChips();
+        }
+      });
+      els.filterProvinceSearch.addEventListener("change", (e) => {
+        const val = e.target.value.trim();
+        if (!val) {
+          setProvinceFilter("");
+          return;
+        }
+        const match =
+          state.provinceStats.find((p) => p.name === val) ||
+          state.provinceStats.find((p) => p.name.includes(val));
+        if (match) setProvinceFilter(match.name);
+      });
+    }
+    if (els.btnToggleAllProvinces) {
+      els.btnToggleAllProvinces.addEventListener("click", () => {
+        state.showAllProvinceChips = !state.showAllProvinceChips;
+        renderProvinceQuickChips();
+      });
+    }
     els.filterYear.addEventListener("change", (e) => {
       state.filters.year = e.target.value;
+      syncUrlWithFilters();
       renderAll();
     });
     els.filterCategory.addEventListener("change", (e) => {
       state.filters.category = e.target.value;
+      syncUrlWithFilters();
       renderAll();
     });
     els.filterSearch.addEventListener("input", (e) => {
@@ -1239,15 +1447,18 @@
     });
     els.btnResetFilters.addEventListener("click", () => {
       state.filters.province = "";
+      state.filters.provinceQuery = "";
       state.filters.year = "";
       state.filters.category = "";
       state.filters.search = "";
       state.filters.sort = "year_desc";
       els.filterProvince.value = "";
+      if (els.filterProvinceSearch) els.filterProvinceSearch.value = "";
       els.filterYear.value = "";
       els.filterCategory.value = "";
       els.filterSearch.value = "";
       els.sortCases.value = "year_desc";
+      syncUrlWithFilters();
       renderAll();
     });
     els.filterSources.addEventListener("input", (e) => {
@@ -1327,7 +1538,7 @@
 
     updateStatusBanner();
     populateFilterOptions();
-    renderProvinceYearMatrix();
+    applyFiltersFromUrl();
     renderAll();
     renderSources();
 
