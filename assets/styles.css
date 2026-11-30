@@ -802,6 +802,51 @@ a:hover {
   color: var(--text);
 }
 
+.case-title-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.case-title-btn:hover {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+.source-ref-list {
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.source-ref-item {
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface-alt);
+}
+
+.source-ref-note {
+  margin-top: 4px;
+  font-size: 0.8rem;
+  color: #92400e;
+}
+
+.source-ref-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
 .case-summary {
   margin: 0;
   font-size: 0.9rem;
@@ -923,7 +968,7 @@ a:hover {
 .modal {
   position: fixed;
   inset: 0;
-  z-index: 1000;
+  z-index: 3000;
   display: flex;
   align-items: center;
   justify-content: center;

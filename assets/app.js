@@ -102,6 +102,26 @@
     return match ? match[0] : "";
   }
 
+  function isHomepageOrIndexUrl(url) {
+    if (!url) return false;
+    try {
+      const parsed = new URL(url);
+      const path = parsed.pathname.replace(/\/+$/, "").toLowerCase();
+      return (
+        path === "" ||
+        path === "/th" ||
+        path === "/en" ||
+        path === "/index" ||
+        path === "/th/index" ||
+        path === "/index.html" ||
+        path === "/newsarticle" ||
+        path === "/news/detail"
+      );
+    } catch {
+      return false;
+    }
+  }
+
   function toNumOrNull(val) {
     if (val === null || val === undefined || val === "") return null;
     const n = Number(val);
@@ -734,15 +754,6 @@
         `;
 
         marker.bindPopup(popupHtml, { maxWidth: 320 });
-        marker.on("popupopen", (e) => {
-          const popupEl = e.popup.getElement();
-          if (!popupEl) return;
-          const btn = popupEl.querySelector("[data-popup-open-case]");
-          if (btn) {
-            btn.addEventListener("click", () => openCaseModal(item));
-          }
-        });
-
         marker.addTo(state.markerLayer);
         state.markersByCaseId.set(String(item.id), { marker, latLng });
       });
@@ -848,7 +859,7 @@
         els.filterProvince.value = prov;
         els.filterYear.value = year;
         renderAll();
-        document.getElementById("incident-map-section").scrollIntoView({ behavior: "smooth" });
+        document.getElementById("cases").scrollIntoView({ behavior: "smooth" });
       });
     });
   }
@@ -917,6 +928,8 @@
         const yearBadge = item.year_be ? `พ.ศ. ${item.year_be}` : "ไม่ระบุปี";
         const firstRefLink = refs.find((r) => r.url);
 
+        const firstRefIsHomepage = firstRefLink ? isHomepageOrIndexUrl(firstRefLink.url) : false;
+
         return `
           <article class="case-card">
             <div class="badge-row">
@@ -925,7 +938,9 @@
               <span class="badge ${catInfo.badgeClass}">${esc(item.category)}</span>
               <span class="badge badge-precision">${esc(precInfo.label)}</span>
             </div>
-            <h3 class="case-title">${esc(item.case_title)}</h3>
+            <h3 class="case-title">
+              <button type="button" class="case-title-btn" data-open-case="${esc(item.id)}">${esc(item.case_title)}</button>
+            </h3>
             <p class="case-summary">${esc(item.summary)}</p>
             <div class="case-meta-list">
               <div><strong>พื้นที่:</strong> ${esc(formatLocationLine(item))}</div>
@@ -935,7 +950,7 @@
             <div class="case-card-footer">
               ${
                 firstRefLink
-                  ? `<a href="${esc(firstRefLink.url)}" target="_blank" rel="noopener noreferrer">แหล่งอ้างอิง (${refs.length}) &nearr;</a>`
+                  ? `<a href="${esc(firstRefLink.url)}" target="_blank" rel="noopener noreferrer" title="${firstRefIsHomepage ? "ลิงก์นี้ชี้ไปยังหน้าหลักของแหล่งที่มา" : "เปิดลิงก์ข่าวต้นฉบับ"}">${firstRefIsHomepage ? "หน้าหลักแหล่งที่มา" : `แหล่งอ้างอิง (${refs.length})`} &nearr;</a>`
                   : `<span class="muted-text">แหล่งอ้างอิง: ${refs.length} รายการ</span>`
               }
               <div class="case-footer-actions">
@@ -944,21 +959,13 @@
                     ? `<button type="button" class="btn btn-secondary btn-sm" data-focus-map="${esc(item.id)}">ดูบนแผนที่</button>`
                     : ""
                 }
-                <button type="button" class="btn btn-primary btn-sm" data-open-case="${esc(item.id)}">รายละเอียด</button>
+                <button type="button" class="btn btn-primary btn-sm" data-open-case="${esc(item.id)}">ดูรายละเอียด</button>
               </div>
             </div>
           </article>
         `;
       })
       .join("");
-
-    els.casesList.querySelectorAll("[data-open-case]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const id = btn.getAttribute("data-open-case");
-        const found = state.cases.find((c) => String(c.id) === String(id));
-        if (found) openCaseModal(found);
-      });
-    });
 
     els.casesList.querySelectorAll("[data-focus-map]").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -993,16 +1000,33 @@
       ? `${item.latitude.toFixed(5)}, ${item.longitude.toFixed(5)} (${precInfo.label})`
       : "ไม่มีข้อมูลพิกัดแผนที่";
 
+    const googleSearchUrl = `https://www.google.com/search?q=${encodeURIComponent(
+      `${item.case_title} ${item.province !== "ไม่ระบุ" ? item.province : ""}`.trim()
+    )}`;
+
     const refsHtml =
       refs.length > 0
-        ? `<ul style="margin: 6px 0 0; padding-left: 18px;">
+        ? `<ul class="source-ref-list">
             ${refs
               .map((r) => {
                 const org = r.organization ? ` (${esc(r.organization)})` : "";
-                if (r.url) {
-                  return `<li><a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a>${org}</li>`;
-                }
-                return `<li>${esc(r.title)}${org}</li>`;
+                const isHome = isHomepageOrIndexUrl(r.url);
+                return `<li class="source-ref-item">
+                  <div><strong>${esc(r.title)}</strong>${org}</div>
+                  ${
+                    isHome
+                      ? `<div class="source-ref-note">หมายเหตุ: ลิงก์ต้นทางที่บันทึกไว้เป็นหน้าหลัก/หน้าดัชนีของหน่วยงาน ไม่ใช่ลิงก์หน้าข่าวตรง</div>`
+                      : ""
+                  }
+                  <div class="source-ref-actions">
+                    ${
+                      r.url
+                        ? `<a class="btn btn-secondary btn-sm" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${isHome ? "เปิดหน้าหลักแหล่งที่มา" : "เปิดลิงก์ข่าวต้นฉบับ"} &nearr;</a>`
+                        : ""
+                    }
+                    <a class="btn btn-primary btn-sm" href="${esc(googleSearchUrl)}" target="_blank" rel="noopener noreferrer">ค้นหาข่าวนี้เพิ่มเติมบน Google &nearr;</a>
+                  </div>
+                </li>`;
               })
               .join("")}
           </ul>`
@@ -1034,11 +1058,22 @@
 
     els.modal.hidden = false;
     document.body.style.overflow = "hidden";
+    if (window.history && typeof window.history.replaceState === "function") {
+      window.history.replaceState(null, "", `#case-${encodeURIComponent(String(item.id))}`);
+    }
   }
 
   function closeCaseModal() {
     els.modal.hidden = true;
     document.body.style.overflow = "";
+    if (window.history && typeof window.history.replaceState === "function" && location.hash.startsWith("#case-")) {
+      window.history.replaceState(null, "", `${location.pathname}${location.search}`);
+    }
+  }
+
+  function openCaseById(id) {
+    const found = state.cases.find((c) => String(c.id) === String(id));
+    if (found) openCaseModal(found);
   }
 
   function renderSources() {
@@ -1152,10 +1187,33 @@
     });
 
     els.modal.querySelectorAll("[data-close-modal]").forEach((el) => {
-      el.addEventListener("click", closeCaseModal);
+      el.addEventListener("click", (e) => {
+        e.preventDefault();
+        closeCaseModal();
+      });
     });
+
+    // Document-level event delegation for all "ดูรายละเอียด" buttons (cards, titles, Leaflet popups)
+    document.addEventListener("click", (e) => {
+      const target = e.target.closest("[data-open-case], [data-popup-open-case]");
+      if (!target) return;
+      e.preventDefault();
+      e.stopPropagation();
+      const id = target.getAttribute("data-open-case") || target.getAttribute("data-popup-open-case");
+      if (id) openCaseById(id);
+    });
+
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape" && !els.modal.hidden) closeCaseModal();
+    });
+
+    window.addEventListener("hashchange", () => {
+      if (location.hash.startsWith("#case-")) {
+        const id = decodeURIComponent(location.hash.slice("#case-".length));
+        if (id) openCaseById(id);
+      } else if (!els.modal.hidden) {
+        closeCaseModal();
+      }
     });
 
     const navLinks = Array.from(document.querySelectorAll(".nav-link"));
@@ -1201,6 +1259,11 @@
     renderProvinceYearMatrix();
     renderAll();
     renderSources();
+
+    if (location.hash.startsWith("#case-")) {
+      const initialId = decodeURIComponent(location.hash.slice("#case-".length));
+      if (initialId) openCaseById(initialId);
+    }
   }
 
   init();
