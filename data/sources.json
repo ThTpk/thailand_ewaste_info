@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-30T19:49:00+07:00",
-  "total_sources": 46,
+  "updated_at": "2026-12-05T09:53:00+07:00",
+  "total_sources": 66,
   "sources": [
     {
       "id": 1,
@@ -462,6 +462,206 @@
       "retrieved_at": "2026-11-30",
       "notes": "สถิติของเสียอันตรายชุมชนและเรื่องร้องเรียนมลพิษ: เรื่องร้องเรียนปี 2568 จ.นครราชสีมา 52 เรื่อง (โรงงานอุตสาหกรรม 55.77%, ขยะและกากอุตสาหกรรม 4 เรื่อง); รวบรวมของเสียอันตรายชุมชน 75.22 ตัน ครบทั้ง 4 จังหวัด",
       "id": 46
+    },
+    {
+      "id": 47,
+      "title": "บุกจับมือไถกลบกากสารพิษสระแก้ว พบสารหนู-แคดเมียม-ตะกั่ว ขยายผลล่าตัวนายทุน 'เสี่ยบุญถาวร'",
+      "organization": "เดลินิวส์ (Dailynews) / มติชน",
+      "url": "https://www.dailynews.co.th/news/6414899/",
+      "published_year": 2569,
+      "source_type": "สื่อมวลชน/ข่าวออนไลน์",
+      "retrieved_at": "2026-12-04",
+      "notes": "ลิงก์สำรอง: https://www.matichon.co.th/region/news_6003023"
+    },
+    {
+      "id": 48,
+      "title": "25 ปีแห่งหายนะ 'ห้วยน้ำพุ-ราชบุรี' พบคราบน้ำสีรุ้งและผลกระทบจากกากอุตสาหกรรมต่อเนื่อง",
+      "organization": "MGR Online",
+      "url": "https://mgronline.com/onlinesection/detail/9690000115188",
+      "published_year": 2569,
+      "source_type": "สื่อมวลชน/ข่าวออนไลน์",
+      "retrieved_at": "2026-12-04",
+      "notes": "รายงานสืบสวนกรณีห้วยน้ำพุ จ.ราชบุรี วันที่ 4 ธ.ค. 2569"
+    },
+    {
+      "id": 49,
+      "title": "กรมศุลกากรจับกุมขยะพิษและขยะอิเล็กทรอนิกส์ปีงบฯ 2569 พุ่งสูงสุดรอบ 5 ปี กว่า 20.5 ล้าน กก. (198 คดี)",
+      "organization": "ไทยพับลิก้า (ThaiPublica) / ฐานเศรษฐกิจ",
+      "url": "https://thaipublica.org/2026/12/thai-customs-seizes-20-million-kg-toxic-waste-2026/",
+      "published_year": 2569,
+      "source_type": "สื่อมวลชน/ข่าวออนไลน์",
+      "retrieved_at": "2026-12-04",
+      "notes": "ลิงก์สำรอง: https://www.thansettakij.com/economy/675195"
+    },
+    {
+      "id": 50,
+      "title": "ทลายเครือข่ายโรงงานขยะพิษปราจีนบุรี ลอบบดขยะอิเล็กทรอนิกส์ผสมขี้ไก่หลอกขายเป็นปุ๋ยอินทรีย์",
+      "organization": "ไทยโพสต์ (ThaiPost) / ข่าวสด / คมชัดลึก",
+      "url": "https://www.thaipost.net/politics-news/1117329/",
+      "published_year": 2569,
+      "source_type": "สื่อมวลชน/ข่าวออนไลน์",
+      "retrieved_at": "2026-12-04",
+      "notes": "ลิงก์สำรอง: https://www.komchadluek.net/news/general-news/626333"
+    },
+    {
+      "id": 51,
+      "title": "DSI รับเป็นคดีพิเศษที่ 165/2569 บ.ระยอง อินดัสเทรียล ลักลอบนำเข้าขยะอิเล็กทรอนิกส์และกากพิษกว่า 10,000 ตัน",
+      "organization": "Thai PBS / DSI / ThaiData",
+      "url": "https://www.thaipbs.or.th/news/content/573284",
+      "published_year": 2569,
+      "source_type": "สื่อมวลชน/หน่วยงานราชการ",
+      "retrieved_at": "2026-12-04",
+      "notes": "ลิงก์สำรอง: https://thaidata.co.th/justice/rayong-industrial-imported-waste-dsi-special-case/"
+    },
+    {
+      "id": 52,
+      "title": "พบกากอุตสาหกรรมและถุงบิ๊กแบ็กลอบทิ้งเกลื่อน ต.บางเตย กว่า 1 ไร่ แจ้งความกว่า 2 ปีคดียังไม่คืบ",
+      "organization": "เดลินิวส์ (Dailynews)",
+      "url": "https://www.dailynews.co.th/news/6380341/",
+      "published_year": 2569,
+      "source_type": "สื่อมวลชน/ข่าวออนไลน์",
+      "retrieved_at": "2026-12-04",
+      "notes": "ข่าว จ.ฉะเชิงเทรา วันที่ 22 พ.ย. 2569"
+    },
+    {
+      "id": 53,
+      "title": "บุกทลายโกดังกากอุตสาหกรรมและขยะอิเล็กทรอนิกส์ฉะเชิงเทรา 6,000 ตัน จ่อขนทิ้งสระบุรี",
+      "organization": "Thai PBS",
+      "url": "https://www.thaipbs.or.th/news/content/572954",
+      "published_year": 2569,
+      "source_type": "สื่อมวลชน/ข่าวออนไลน์",
+      "retrieved_at": "2026-12-04",
+      "notes": "ข่าว จ.ฉะเชิงเทรา วันที่ 19 พ.ย. 2569"
+    },
+    {
+      "id": 54,
+      "title": "ทส. บุกตรวจโรงงานระยองหลังคลิปปะทะเดือด พบซุกขยะอิเล็กทรอนิกส์-กากอุตสาหกรรมกว่า 1,000 ตัน",
+      "organization": "THE STANDARD",
+      "url": "https://thestandard.co/rayong-factory-electronic-waste-inspection/",
+      "published_year": 2569,
+      "source_type": "สื่อมวลชน/ข่าวออนไลน์",
+      "retrieved_at": "2026-12-04",
+      "notes": "ข่าว จ.ระยอง วันที่ 30 ต.ค. 2569"
+    },
+    {
+      "id": 55,
+      "title": "รัฐบาลระดม 50 ชุดปฏิบัติการปูพรมตรวจโรงงานขยะอิเล็กทรอนิกส์เถื่อนทั่วประเทศ",
+      "organization": "Bangkok Post / THE STANDARD",
+      "url": "https://www.bangkokpost.com/thailand/general/3341839/50-teams-deployed-to-probe-toxic-ewaste-sites",
+      "published_year": 2569,
+      "source_type": "สื่อมวลชน/ข่าวออนไลน์",
+      "retrieved_at": "2026-12-04",
+      "notes": "ข่าวภาพรวมมาตรการระดับประเทศ (ไม่นับเป็นเคสรายจังหวัด); ลิงก์สำรอง: https://thestandard.co/thailand-measures-crackdown-electronic-waste/"
+    },
+    {
+      "id": 56,
+      "title": "กรมควบคุมมลพิษลุยตรวจสอบกองกากสารเคมี-ขยะอิเล็กทรอนิกส์ลอบทิ้งใกล้แหล่งน้ำ อ.พนัสนิคม",
+      "organization": "เดลินิวส์ (Dailynews)",
+      "url": "https://www.dailynews.co.th/news/6203915/",
+      "published_year": 2569,
+      "source_type": "สื่อมวลชน/ข่าวออนไลน์",
+      "retrieved_at": "2026-12-04",
+      "notes": "ข่าว จ.ชลบุรี วันที่ 19 ก.ย. 2569"
+    },
+    {
+      "id": 57,
+      "title": "ตำรวจสอบสวนกลาง (CIB) บุกทลายโรงงานขยะอิเล็กทรอนิกส์เถื่อนอยุธยา ยึดของกลาง 256 ตัน",
+      "organization": "กรุงเทพธุรกิจ (BangkokBizNews)",
+      "url": "https://www.bangkokbiznews.com/news/news-update/1179914",
+      "published_year": 2568,
+      "source_type": "สื่อมวลชน/ข่าวออนไลน์",
+      "retrieved_at": "2026-12-04",
+      "notes": "ลิงก์ข่าวตรงเสริมเคสเดิม id=22 (อ.บางปะหัน จ.พระนครศรีอยุธยา)"
+    },
+    {
+      "id": 58,
+      "title": "เปิดโปงเครือข่ายโรงงานทุนจีนลักลอบนำเข้าและซุกซ่อน 'ฝุ่นแดง' (EAF Dust) หลายหมื่นตัน",
+      "organization": "Thai PBS Decode",
+      "url": "https://www.thaipbs.or.th/decode/20250502-electric-arc-furnace-dust-chinese-factory",
+      "published_year": 2568,
+      "source_type": "สื่อสารคดี/ข่าวสิ่งแวดล้อม",
+      "retrieved_at": "2026-12-04",
+      "notes": "รายงานเจาะลึกเครือข่ายฝุ่นแดง EAF Dust วันที่ 2 พ.ค. 2568"
+    },
+    {
+      "id": 59,
+      "title": "ลักลอบเททิ้งกากอุตสาหกรรมและของเหลวกรดเข้มข้นบนพื้นที่ 30 ไร่ ริมทางหลวง 347 อ.บางปะหัน",
+      "organization": "กรมโรงงานอุตสาหกรรม (DIW)",
+      "url": "https://www.diw.go.th/webdiw/pr66-341/",
+      "published_year": 2566,
+      "source_type": "เว็บไซต์หน่วยงานราชการ",
+      "retrieved_at": "2026-12-04",
+      "notes": "ข่าวประชาสัมพันธ์ กรอ. pr66-341 จ.พระนครศรีอยุธยา ปี 2566"
+    },
+    {
+      "id": 60,
+      "title": "ไทยมีขยะอิเล็กทรอนิกส์กว่า 700,000 ตันต่อปี แต่เข้าสู่ระบบกำจัดถูกต้องไม่ถึง 1% พร้อมวิกฤตซากแบตเตอรี่ EV",
+      "organization": "The Nation Thailand / ประชาไท",
+      "url": "https://www.nationthailand.com/sustaination/40074187",
+      "published_year": 2569,
+      "source_type": "สื่อมวลชน/ข่าวออนไลน์",
+      "retrieved_at": "2026-12-04",
+      "notes": "รายงานภาพรวมสถานการณ์ระดับประเทศ (ไม่นับเป็นเคสรายจังหวัด); ลิงก์สำรอง: https://prachatai.com/journal/2026/11/119596"
+    },
+    {
+      "id": 61,
+      "title": "เปิดปฏิบัติการค้นโรงงานขยะอิเล็กทรอนิกส์ จ.ปทุมธานี พบของกลางกว่า 1,000 ตัน ไม่มีใบอนุญาต",
+      "organization": "สวพ.FM91",
+      "url": "https://fm91bkk.com/newsarticle/17047",
+      "published_year": 2567,
+      "source_type": "สื่อมวลชน/ข่าวออนไลน์",
+      "retrieved_at": "2026-12-04",
+      "notes": "ข่าว จ.ปทุมธานี ปี 2567"
+    },
+    {
+      "id": 62,
+      "title": "รายงานภาคประชาสังคม (EARTH) เฝ้าระวังการปนเปื้อนโลหะหนักจากการเผาและทิ้งขยะอิเล็กทรอนิกส์ จ.กาฬสินธุ์",
+      "organization": "มูลนิธิบูรณะนิเวศ (EARTH)",
+      "url": "https://www.earththailand.org/th/article/6806",
+      "published_year": 2567,
+      "source_type": "ภาคประชาสังคม/วิชาการ",
+      "retrieved_at": "2026-12-04",
+      "notes": "รายงานติดตามพื้นที่ อ.ฆ้องชัย จ.กาฬสินธุ์ ปี 2567"
+    },
+    {
+      "id": 63,
+      "title": "อัปเดตคดี บ.เอกอุทัย จำกัด: DSI รับเป็นคดีพิเศษที่ 166/2569 และ กรอ. เดินหน้ากำจัดเฟส 2",
+      "organization": "กรมสอบสวนคดีพิเศษ (DSI) / กรมโรงงานอุตสาหกรรม / Thai PBS",
+      "url": "https://www.dsi.go.th/th/Detail/e9017dde6b309d771d2f80ce633bd2b7",
+      "published_year": 2569,
+      "source_type": "เว็บไซต์หน่วยงานราชการ",
+      "retrieved_at": "2026-12-04",
+      "notes": "ลิงก์สำรอง: https://www.diw.go.th/webdiw/pr68-710/"
+    },
+    {
+      "id": 64,
+      "title": "อัปเดตคดี บ.วิน โพรเสส จำกัด: จำคุก 5 ปี 15 เดือน ขนย้ายอะลูมิเนียมดรอส 5,400 ตันเสร็จ 100% และงบ 27 ล้านกำจัดถังสารเคมี",
+      "organization": "MGR Online / กรมโรงงานอุตสาหกรรม (DIW)",
+      "url": "https://mgronline.com/onlinesection/detail/9690000024631",
+      "published_year": 2569,
+      "source_type": "สื่อมวลชน/หน่วยงานราชการ",
+      "retrieved_at": "2026-12-04",
+      "notes": "ลิงก์สำรอง: https://www.diw.go.th/webdiw/pr68-247/"
+    },
+    {
+      "id": 65,
+      "title": "คดีฝุ่นแดง บ.ซิน เคอ หยวน สตีล จำกัด (อ.บ้านค่าย จ.ระยอง): กรอ.อนุมัติเปิดผลิตและยื่นขอปลดล็อกขนย้ายฝุ่นแดง",
+      "organization": "MGR Online / กรุงเทพธุรกิจ",
+      "url": "https://mgronline.com/news1/detail/9690000069555",
+      "published_year": 2569,
+      "source_type": "สื่อมวลชน/ข่าวออนไลน์",
+      "retrieved_at": "2026-12-04",
+      "notes": "ลิงก์สำรอง: https://www.bangkokbiznews.com/economics/1237315"
+    },
+    {
+      "id": 66,
+      "title": "อัปเดตคดีกากแคดเมียม 15,000 ตัน: ประกาศเขตภัยพิบัติสมุทรสาครและติดตามการขนย้ายกลับ จ.ตาก",
+      "organization": "Bangkok Post / ประชาไท (EnLAW) / สำนักข่าวอิศรา",
+      "url": "https://www.bangkokpost.com/thailand/general/2771046/cadmium-disaster-zone-declared",
+      "published_year": 2567,
+      "source_type": "สื่อมวลชน/ภาคประชาสังคม",
+      "retrieved_at": "2026-12-04",
+      "notes": "ลิงก์สำรอง: https://prachatai.com/journal/2024/04/108733"
     }
   ]
 }
